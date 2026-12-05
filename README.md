@@ -392,13 +392,13 @@
 
 - `open` [Keep submobject opacity in ShowIncreasingSubsets and its subclasses](https://github.com/ManimCommunity/manim/pull/5117) <sub>ManimCommunity/manim#5117</sub>
 
-**Poetry** &nbsp;<sub>1 in review</sub>
-
-- `open` [fix(plugins): name the plugin that fails to load or activate](https://github.com/python-poetry/poetry/pull/11182) <sub>python-poetry/poetry#11182</sub>
-
 **Claude Code Templates** &nbsp;<sub>1 in review</sub>
 
 - `open` [Add LLMSlim MCP to integration](https://github.com/davila7/claude-code-templates/pull/1226) <sub>davila7/claude-code-templates#1226</sub>
+
+**Poetry** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix(plugins): name the plugin that fails to load or activate](https://github.com/python-poetry/poetry/pull/11182) <sub>python-poetry/poetry#11182</sub>
 
 **Lightning AI** &nbsp;<sub>1 in review</sub>
 
