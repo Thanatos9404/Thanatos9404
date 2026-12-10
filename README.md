@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="210 pull requests to 84 organisations, 123 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="210 pull requests to 84 organisations, 124 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 210 pull requests</b> (123 merged), grouped by organisation</summary>
+<summary><b>All 210 pull requests</b> (124 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -358,6 +358,10 @@
 
 - `merged` [Fix Permission denied error from `bikeshed echidna` on Windows](https://github.com/speced/bikeshed/pull/3328) <sub>speced/bikeshed#3328</sub>
 
+**Dapr** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
+
 **toolsdk.ai** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [Add LLMSlim Memory MCP server](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/951) <sub>toolsdk-ai/toolsdk-mcp-registry#951</sub>
@@ -501,10 +505,6 @@
 **Datadog** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix(dogshell): validate `metric post --type` and send `counter` as `count`](https://github.com/DataDog/datadogpy/pull/1001) <sub>DataDog/datadogpy#1001</sub>
-
-**Dapr** &nbsp;<sub>1 in review</sub>
-
-- `open` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
 
 **Hyperledger Firefly** &nbsp;<sub>1 in review</sub>
 
