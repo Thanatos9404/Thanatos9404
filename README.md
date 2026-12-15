@@ -358,13 +358,13 @@
 
 - `merged` [Fix Permission denied error from `bikeshed echidna` on Windows](https://github.com/speced/bikeshed/pull/3328) <sub>speced/bikeshed#3328</sub>
 
-**Dapr** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
-
 **toolsdk.ai** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [Add LLMSlim Memory MCP server](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/951) <sub>toolsdk-ai/toolsdk-mcp-registry#951</sub>
+
+**Dapr** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
 
 **Scikit-HEP** &nbsp;<sub>1 merged of 2</sub>
 
@@ -386,7 +386,7 @@
 
 **crewAI** &nbsp;<sub>1 in review</sub>
 
-- `open` [fix(tools): serialize function tool callables as dotted paths](https://github.com/crewAIInc/crewAI/pull/8104) <sub>crewAIInc/crewAI#8104</sub>
+- `closed` [fix(tools): serialize function tool callables as dotted paths](https://github.com/crewAIInc/crewAI/pull/8104) <sub>crewAIInc/crewAI#8104</sub>
 
 **mitmproxy** &nbsp;<sub>1 in review</sub>
 
@@ -462,13 +462,13 @@
 
 - `open` [Fix UBSAN undefined-shift in ntfs_make_data_run (GH #1857)](https://github.com/sleuthkit/sleuthkit/pull/3576) <sub>sleuthkit/sleuthkit#3576</sub>
 
-**RDFLib** &nbsp;<sub>1 in review</sub>
-
-- `open` [fix: support solution modifiers in short form CONSTRUCT WHERE queries](https://github.com/RDFLib/rdflib/pull/3660) <sub>RDFLib/rdflib#3660</sub>
-
 **Future AGI** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
+
+**RDFLib** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix: support solution modifiers in short form CONSTRUCT WHERE queries](https://github.com/RDFLib/rdflib/pull/3660) <sub>RDFLib/rdflib#3660</sub>
 
 **Indico** &nbsp;<sub>1 in review</sub>
 
