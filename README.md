@@ -484,7 +484,7 @@
 
 **libpng** &nbsp;<sub>1 in review</sub>
 
-- `open` [fix: Correct interlaced 16-to-8-bit reads in the simplified API](https://github.com/pnggroup/libpng/pull/947) <sub>pnggroup/libpng#947</sub>
+- `closed` [fix: Correct interlaced 16-to-8-bit reads in the simplified API](https://github.com/pnggroup/libpng/pull/947) <sub>pnggroup/libpng#947</sub>
 
 **Milvus** &nbsp;<sub>1 in review</sub>
 
