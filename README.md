@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="210 pull requests to 84 organisations, 126 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="212 pull requests to 85 organisations, 126 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 210 pull requests</b> (126 merged), grouped by organisation</summary>
+<summary><b>All 212 pull requests</b> (126 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -420,6 +420,11 @@
 **Vercel** &nbsp;<sub>1 in review</sub>
 
 - `open` [docs: add LLMSlim as a community memory provider](https://github.com/vercel/ai/pull/23502) <sub>vercel/ai#23502</sub>
+
+**triton-lang** &nbsp;<sub>2 in review</sub>
+
+- `open` [(Interpreter) Preserve NaN padding on BF16 and FP8 descriptor loads](https://github.com/triton-lang/triton/pull/13297) <sub>triton-lang/triton#13297</sub>
+- `open` [(Interpreter) Preserve BF16 range and round scaled dot operands before accumulation](https://github.com/triton-lang/triton/pull/13296) <sub>triton-lang/triton#13296</sub>
 
 **KaTeX** &nbsp;<sub>1 in review</sub>
 
