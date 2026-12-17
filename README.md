@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="212 pull requests to 85 organisations, 126 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="221 pull requests to 92 organisations, 126 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 212 pull requests</b> (126 merged), grouped by organisation</summary>
+<summary><b>All 221 pull requests</b> (126 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -253,10 +253,11 @@
 - `merged` [Only link `.css` files in assets as stylesheets](https://github.com/plotly/dash/pull/4105) <sub>plotly/dash#4105</sub>
 - `open` [Accept None elements in color, number and angle arrays so from_json loads figures with NaN](https://github.com/plotly/plotly.py/pull/5856) <sub>plotly/plotly.py#5856</sub>
 
-**Emscripten** &nbsp;<sub>2 merged of 2</sub>
+**Emscripten** &nbsp;<sub>2 merged of 3</sub>
 
 - `merged` [Fix the status message for counted main loop blockers](https://github.com/emscripten-core/emscripten/pull/28177) <sub>emscripten-core/emscripten#28177</sub>
 - `merged` [Fix emscripten_get_exported_function for names that are not exported](https://github.com/emscripten-core/emscripten/pull/28207) <sub>emscripten-core/emscripten#28207</sub>
+- `open` [(docs) Add Yashvardhan Thanvi to AUTHORS. NFC](https://github.com/emscripten-core/emscripten/pull/28682) <sub>emscripten-core/emscripten#28682</sub>
 
 **Angular** &nbsp;<sub>1 merged of 2</sub>
 
@@ -384,6 +385,10 @@
 
 - `merged` [fix(command): give Aborted and NoTests an exit severity](https://github.com/privateerproj/privateer-sdk/pull/340) <sub>privateerproj/privateer-sdk#340</sub>
 
+**Go** &nbsp;<sub>1 in review</sub>
+
+- `open` [go/ast: keep trailing comments inside their enclosing declaration](https://github.com/golang/go/pull/84138) <sub>golang/go#84138</sub>
+
 **Mermaid** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix(quadrant): escape the dot in point coordinate lexer rules](https://github.com/mermaid-js/mermaid/pull/8579) <sub>mermaid-js/mermaid#8579</sub>
@@ -400,6 +405,10 @@
 
 - `open` [Keep submobject opacity in ShowIncreasingSubsets and its subclasses](https://github.com/ManimCommunity/manim/pull/5117) <sub>ManimCommunity/manim#5117</sub>
 
+**Python Software Foundation** &nbsp;<sub>1 in review</sub>
+
+- `open` [Show cell diffs for Jupyter notebooks read from stdin](https://github.com/psf/black/pull/5888) <sub>psf/black#5888</sub>
+
 **Claude Code Templates** &nbsp;<sub>1 in review</sub>
 
 - `open` [Add LLMSlim MCP to integration](https://github.com/davila7/claude-code-templates/pull/1226) <sub>davila7/claude-code-templates#1226</sub>
@@ -407,6 +416,15 @@
 **Poetry** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix(plugins): name the plugin that fails to load or activate](https://github.com/python-poetry/poetry/pull/11182) <sub>python-poetry/poetry#11182</sub>
+
+**NumPy** &nbsp;<sub>1 in review</sub>
+
+- `closed` [BUG: Use histogram bin edges when rounding can skip a bin](https://github.com/numpy/numpy/pull/33735) <sub>numpy/numpy#33735</sub>
+
+**Hugging Face** &nbsp;<sub>2 in review</sub>
+
+- `open` [Preserve ClassLabel names in streaming Arrow batches](https://github.com/huggingface/datasets/pull/9366) <sub>huggingface/datasets#9366</sub>
+- `open` [Stabilize affixed symbol IDs and alphabet cutoff ties in BPE training](https://github.com/huggingface/tokenizers/pull/2884) <sub>huggingface/tokenizers#2884</sub>
 
 **Lightning AI** &nbsp;<sub>1 in review</sub>
 
@@ -420,6 +438,10 @@
 **Vercel** &nbsp;<sub>1 in review</sub>
 
 - `open` [docs: add LLMSlim as a community memory provider](https://github.com/vercel/ai/pull/23502) <sub>vercel/ai#23502</sub>
+
+**Locust** &nbsp;<sub>1 in review</sub>
+
+- `open` [Use the CSV row timestamp for full-history percentiles](https://github.com/locustio/locust/pull/3684) <sub>locustio/locust#3684</sub>
 
 **triton-lang** &nbsp;<sub>2 in review</sub>
 
@@ -447,6 +469,10 @@
 
 - `open` [Fix Snap with Circles in GeometryCollection](https://github.com/openlayers/openlayers/pull/17699) <sub>openlayers/openlayers#17699</sub>
 
+**serde-rs** &nbsp;<sub>1 in review</sub>
+
+- `closed` [Deserialize adjacently tagged newtype variants with a skipped field](https://github.com/serde-rs/serde/pull/3144) <sub>serde-rs/serde#3144</sub>
+
 **Cython** &nbsp;<sub>1 in review</sub>
 
 - `open` [Fix compiler crash on a missing cimported module attribute inside a function](https://github.com/cython/cython/pull/8099) <sub>cython/cython#8099</sub>
@@ -454,6 +480,10 @@
 **Spring** &nbsp;<sub>1 in review</sub>
 
 - `open` [Add CSP nonce to the default OAuth2 consent page](https://github.com/spring-projects/spring-security/pull/20014) <sub>spring-projects/spring-security#20014</sub>
+
+**rustls** &nbsp;<sub>1 in review</sub>
+
+- `open` [Keep CompressionCache variants consistent and check std API compatibility in CI](https://github.com/rustls/rustls/pull/3542) <sub>rustls/rustls#3542</sub>
 
 **KubeEdge** &nbsp;<sub>1 in review</sub>
 
