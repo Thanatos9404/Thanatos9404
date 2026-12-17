@@ -7,7 +7,7 @@
    "merged": 3,
    "prs": 5,
    "open": 2,
-   "stars": 36061
+   "stars": 36076
   },
   {
    "name": "Microsoft",
@@ -15,7 +15,7 @@
    "merged": 4,
    "prs": 10,
    "open": 4,
-   "stars": 43351
+   "stars": 43355
   },
   {
    "name": "Google",
@@ -23,7 +23,7 @@
    "merged": 2,
    "prs": 5,
    "open": 2,
-   "stars": 12013
+   "stars": 12014
   },
   {
    "name": "Meta",
@@ -31,7 +31,7 @@
    "merged": 6,
    "prs": 11,
    "open": 5,
-   "stars": 117307
+   "stars": 117313
   },
   {
    "name": "AWS",
@@ -87,7 +87,7 @@
    "merged": 11,
    "prs": 18,
    "open": 7,
-   "stars": 84692
+   "stars": 84694
   },
   {
    "name": "OpenTelemetry",
@@ -111,7 +111,7 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 73123
+   "stars": 73128
   },
   {
    "name": "Pydantic",
@@ -119,7 +119,7 @@
    "merged": 2,
    "prs": 3,
    "open": 0,
-   "stars": 26357
+   "stars": 26359
   },
   {
    "name": "Docling",
@@ -127,7 +127,7 @@
    "merged": 3,
    "prs": 3,
    "open": 0,
-   "stars": 72419
+   "stars": 72427
   },
   {
    "name": "Mozilla.ai",
@@ -159,7 +159,7 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 8633
+   "stars": 8637
   },
   {
    "name": "Nous Research",
@@ -167,7 +167,7 @@
    "merged": 3,
    "prs": 3,
    "open": 0,
-   "stars": 273891
+   "stars": 273930
   },
   {
    "name": "nvm",
@@ -175,7 +175,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 96405
+   "stars": 96410
   },
   {
    "name": "jadx",
@@ -183,7 +183,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 52375
+   "stars": 52376
   },
   {
    "name": "Plotly",
@@ -215,15 +215,15 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 26914
+   "stars": 26915
   },
   {
    "name": "radare2",
    "logo": "radareorg",
-   "merged": 17,
+   "merged": 18,
    "prs": 18,
-   "open": 1,
-   "stars": 25667
+   "open": 0,
+   "stars": 25668
   },
   {
    "name": "fasthttp",
@@ -255,7 +255,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 7900
+   "stars": 7899
   },
   {
    "name": "Cloud Custodian",
@@ -279,7 +279,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 5973
+   "stars": 5974
   },
   {
    "name": "EvoScientist",
@@ -319,7 +319,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 3024
+   "stars": 3028
   },
   {
    "name": "Carvel",
@@ -351,7 +351,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 675
+   "stars": 676
   },
   {
    "name": "Dapr",
@@ -391,7 +391,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 138322
+   "stars": 138335
   },
   {
    "name": "Mermaid",
@@ -399,7 +399,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 91558
+   "stars": 91560
   },
   {
    "name": "crewAI",
@@ -407,7 +407,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 61993
+   "stars": 61998
   },
   {
    "name": "mitmproxy",
@@ -415,7 +415,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 47723
+   "stars": 47728
   },
   {
    "name": "Manim Community",
@@ -423,7 +423,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 44352
+   "stars": 44356
   },
   {
    "name": "Python Software Foundation",
@@ -431,7 +431,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 42319
+   "stars": 42322
   },
   {
    "name": "Claude Code Templates",
@@ -439,7 +439,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 35094
+   "stars": 35097
   },
   {
    "name": "Poetry",
@@ -447,7 +447,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 34305
+   "stars": 34306
   },
   {
    "name": "NumPy",
@@ -455,7 +455,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 33681
+   "stars": 33684
   },
   {
    "name": "Hugging Face",
@@ -463,7 +463,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 33678
+   "stars": 33681
   },
   {
    "name": "Lightning AI",
@@ -479,7 +479,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 30792
+   "stars": 30791
   },
   {
    "name": "Vercel",
@@ -487,7 +487,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 28620
+   "stars": 28621
   },
   {
    "name": "Locust",
@@ -527,7 +527,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 14088
+   "stars": 14089
   },
   {
    "name": "Open Asset Import Library",
@@ -535,7 +535,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 13392
+   "stars": 13391
   },
   {
    "name": "OpenLayers",
@@ -551,7 +551,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 11169
+   "stars": 11171
   },
   {
    "name": "Cython",
@@ -583,7 +583,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 7660
+   "stars": 7661
   },
   {
    "name": "Pylint",
@@ -663,7 +663,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 1036
+   "stars": 1035
   },
   {
    "name": "conda-forge",
@@ -739,7 +739,7 @@
   }
  ],
  "prs": 224,
- "merged": 126,
+ "merged": 127,
  "orgs": 92,
  "merged_orgs": [
   "NVIDIA",
@@ -806,7 +806,7 @@
    "url": "https://github.com/NousResearch/hermes-agent",
    "kind": "integration",
    "owner": "Nous Research",
-   "stars": 273891
+   "stars": 273930
   },
   {
    "name": "Awesome Chatgpt Zh",
@@ -838,7 +838,7 @@
    "url": "https://github.com/raycast/extensions",
    "kind": "integration",
    "owner": "Raycast",
-   "stars": 7900
+   "stars": 7899
   },
   {
    "name": "Awesome LLMOps",
@@ -878,7 +878,7 @@
    "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
    "kind": "list",
    "owner": "HOL (Hashgraph Online)",
-   "stars": 1696
+   "stars": 1697
   },
   {
    "name": "Awesome MCP Servers",
@@ -934,7 +934,7 @@
    "url": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
    "kind": "integration",
    "owner": "toolsdk.ai",
-   "stars": 675
+   "stars": 676
   },
   {
    "name": "Azure OpenAI LLM Notes",
@@ -990,7 +990,7 @@
    "url": "https://github.com/Sami-Uysal/awesome-open-ai-developer-tools",
    "kind": "list",
    "owner": "Sami Uysal",
-   "stars": 94
+   "stars": 95
   }
  ],
  "llmslim": {
@@ -1011,5 +1011,5 @@
    "created": "2026-10-23"
   }
  ],
- "fingerprint": "prs=263;merged=147;open=89;repos=215;newest=vendir;llmslim=0.12.0"
+ "fingerprint": "prs=263;merged=148;open=88;repos=215;newest=vendir;llmslim=0.12.0"
 }
