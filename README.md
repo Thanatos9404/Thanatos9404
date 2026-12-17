@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="221 pull requests to 92 organisations, 126 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="224 pull requests to 92 organisations, 126 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 221 pull requests</b> (126 merged), grouped by organisation</summary>
+<summary><b>All 224 pull requests</b> (126 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -268,7 +268,7 @@
 
 - `merged` [(bash) Return the cURL exit status when the body is piped on stdin](https://github.com/OpenAPITools/openapi-generator/pull/25526) <sub>OpenAPITools/openapi-generator#25526</sub>
 
-**radare2** &nbsp;<sub>17 merged of 17</sub>
+**radare2** &nbsp;<sub>17 merged of 18</sub>
 
 - `merged` [Don't escape ! in r_str_escape_sh on Unix ##util](https://github.com/radareorg/radare2/pull/27287) <sub>radareorg/radare2#27287</sub>
 - `merged` [Don't truncate long commands in r_sys_cmdf and r_sys_cmd_strf ##util](https://github.com/radareorg/radare2/pull/27303) <sub>radareorg/radare2#27303</sub>
@@ -287,6 +287,7 @@
 - `merged` [Fix #4974 - Print binary Cd data in value order ##disasm](https://github.com/radareorg/radare2/pull/27348) <sub>radareorg/radare2#27348</sub>
 - `merged` [Read ihj pf values from the file for ELF and PE headers ##bin](https://github.com/radareorg/radare2/pull/27401) <sub>radareorg/radare2#27401</sub>
 - `merged` [Show Cd data in binary for ahi b, as for instructions ##disasm](https://github.com/radareorg/radare2/pull/27400) <sub>radareorg/radare2#27400</sub>
+- `open` [Remove a duplicate column-grep regression ##test](https://github.com/radareorg/radare2/pull/27984) <sub>radareorg/radare2#27984</sub>
 
 **fasthttp** &nbsp;<sub>2 merged of 2</sub>
 
@@ -351,13 +352,15 @@
 
 - `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
 
+**Carvel** &nbsp;<sub>1 merged of 3</sub>
+
+- `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
+- `open` [Let template.replace() target the caller from a loaded module](https://github.com/carvel-dev/ytt/pull/1037) <sub>carvel-dev/ytt#1037</sub>
+- `open` [Report sync failures in --json output](https://github.com/carvel-dev/vendir/pull/499) <sub>carvel-dev/vendir#499</sub>
+
 **ZNC** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [web: send a nonce-based Content-Security-Policy](https://github.com/znc/znc/pull/2066) <sub>znc/znc#2066</sub>
-
-**Carvel** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
 
 **Bikeshed** &nbsp;<sub>1 merged of 1</sub>
 
