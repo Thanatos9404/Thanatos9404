@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="224 pull requests to 92 organisations, 127 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="225 pull requests to 93 organisations, 127 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 224 pull requests</b> (127 merged), grouped by organisation</summary>
+<summary><b>All 225 pull requests</b> (127 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -395,6 +395,10 @@
 **Mermaid** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix(quadrant): escape the dot in point coordinate lexer rules](https://github.com/mermaid-js/mermaid/pull/8579) <sub>mermaid-js/mermaid#8579</sub>
+
+**Django** &nbsp;<sub>1 in review</sub>
+
+- `open` [Fixed #37620 -- Fixed a crash ordering by a relation with conditional Meta.ordering.](https://github.com/django/django/pull/22488) <sub>django/django#22488</sub>
 
 **crewAI** &nbsp;<sub>1 in review</sub>
 

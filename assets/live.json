@@ -1,5 +1,5 @@
 {
- "repos": 140,
+ "repos": 141,
  "org_list": [
   {
    "name": "NVIDIA",
@@ -7,7 +7,7 @@
    "merged": 3,
    "prs": 5,
    "open": 2,
-   "stars": 36076
+   "stars": 36094
   },
   {
    "name": "Microsoft",
@@ -15,7 +15,7 @@
    "merged": 4,
    "prs": 10,
    "open": 4,
-   "stars": 43355
+   "stars": 43367
   },
   {
    "name": "Google",
@@ -23,7 +23,7 @@
    "merged": 2,
    "prs": 5,
    "open": 2,
-   "stars": 12014
+   "stars": 12021
   },
   {
    "name": "Meta",
@@ -31,7 +31,7 @@
    "merged": 6,
    "prs": 11,
    "open": 5,
-   "stars": 117313
+   "stars": 117318
   },
   {
    "name": "AWS",
@@ -39,7 +39,7 @@
    "merged": 16,
    "prs": 19,
    "open": 1,
-   "stars": 13265
+   "stars": 13266
   },
   {
    "name": "IBM",
@@ -47,7 +47,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 5073
+   "stars": 5080
   },
   {
    "name": "Tesla",
@@ -63,7 +63,7 @@
    "merged": 4,
    "prs": 4,
    "open": 0,
-   "stars": 10746
+   "stars": 10747
   },
   {
    "name": "Mozilla",
@@ -111,7 +111,7 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 73128
+   "stars": 73129
   },
   {
    "name": "Pydantic",
@@ -119,7 +119,7 @@
    "merged": 2,
    "prs": 3,
    "open": 0,
-   "stars": 26359
+   "stars": 26363
   },
   {
    "name": "Docling",
@@ -127,7 +127,7 @@
    "merged": 3,
    "prs": 3,
    "open": 0,
-   "stars": 72427
+   "stars": 72443
   },
   {
    "name": "Mozilla.ai",
@@ -143,7 +143,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 3824
+   "stars": 3827
   },
   {
    "name": "Pyodide",
@@ -159,7 +159,7 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 8637
+   "stars": 8639
   },
   {
    "name": "Nous Research",
@@ -167,7 +167,7 @@
    "merged": 3,
    "prs": 3,
    "open": 0,
-   "stars": 273930
+   "stars": 274044
   },
   {
    "name": "nvm",
@@ -175,7 +175,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 96410
+   "stars": 96428
   },
   {
    "name": "jadx",
@@ -183,7 +183,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 52376
+   "stars": 52379
   },
   {
    "name": "Plotly",
@@ -191,7 +191,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 43534
+   "stars": 43536
   },
   {
    "name": "Emscripten",
@@ -199,7 +199,7 @@
    "merged": 2,
    "prs": 3,
    "open": 1,
-   "stars": 27829
+   "stars": 27831
   },
   {
    "name": "Angular",
@@ -207,7 +207,7 @@
    "merged": 1,
    "prs": 2,
    "open": 0,
-   "stars": 27020
+   "stars": 27022
   },
   {
    "name": "OpenAPI Tools",
@@ -215,7 +215,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 26915
+   "stars": 26917
   },
   {
    "name": "radare2",
@@ -223,7 +223,7 @@
    "merged": 18,
    "prs": 18,
    "open": 0,
-   "stars": 25668
+   "stars": 25673
   },
   {
    "name": "fasthttp",
@@ -231,7 +231,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 23531
+   "stars": 23532
   },
   {
    "name": "Hermes WebUI",
@@ -239,7 +239,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 19866
+   "stars": 19867
   },
   {
    "name": "Kivy",
@@ -255,7 +255,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 7899
+   "stars": 7901
   },
   {
    "name": "Cloud Custodian",
@@ -271,7 +271,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 6055
+   "stars": 6054
   },
   {
    "name": "OpenSSF",
@@ -279,7 +279,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 5974
+   "stars": 5975
   },
   {
    "name": "EvoScientist",
@@ -287,7 +287,7 @@
    "merged": 8,
    "prs": 8,
    "open": 0,
-   "stars": 5096
+   "stars": 5097
   },
   {
    "name": "Coraza",
@@ -311,7 +311,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 3304
+   "stars": 3305
   },
   {
    "name": "Future AGI",
@@ -319,7 +319,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 3028
+   "stars": 3050
   },
   {
    "name": "Carvel",
@@ -327,7 +327,7 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 2308
+   "stars": 2309
   },
   {
    "name": "ZNC",
@@ -351,7 +351,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 676
+   "stars": 680
   },
   {
    "name": "Dapr",
@@ -391,7 +391,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 138335
+   "stars": 138353
   },
   {
    "name": "Mermaid",
@@ -399,7 +399,15 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 91560
+   "stars": 91571
+  },
+  {
+   "name": "Django",
+   "logo": "django",
+   "merged": 0,
+   "prs": 1,
+   "open": 1,
+   "stars": 90194
   },
   {
    "name": "crewAI",
@@ -407,7 +415,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 61998
+   "stars": 62006
   },
   {
    "name": "mitmproxy",
@@ -415,7 +423,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 47728
+   "stars": 47732
   },
   {
    "name": "Manim Community",
@@ -423,7 +431,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 44356
+   "stars": 44392
   },
   {
    "name": "Python Software Foundation",
@@ -439,7 +447,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 35097
+   "stars": 35103
   },
   {
    "name": "Poetry",
@@ -455,7 +463,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 33684
+   "stars": 33691
   },
   {
    "name": "Hugging Face",
@@ -463,7 +471,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 33681
+   "stars": 33689
   },
   {
    "name": "Lightning AI",
@@ -471,7 +479,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 31525
+   "stars": 31527
   },
   {
    "name": "Helm",
@@ -479,7 +487,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 30791
+   "stars": 30795
   },
   {
    "name": "Vercel",
@@ -487,7 +495,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 28621
+   "stars": 28632
   },
   {
    "name": "Locust",
@@ -495,7 +503,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 28357
+   "stars": 28362
   },
   {
    "name": "triton-lang",
@@ -503,7 +511,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 20772
+   "stars": 20777
   },
   {
    "name": "KaTeX",
@@ -511,7 +519,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 20614
+   "stars": 20613
   },
   {
    "name": "NLTK",
@@ -527,7 +535,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 14089
+   "stars": 14092
   },
   {
    "name": "Open Asset Import Library",
@@ -535,7 +543,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 13391
+   "stars": 13392
   },
   {
    "name": "OpenLayers",
@@ -551,7 +559,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 11171
+   "stars": 11173
   },
   {
    "name": "Cython",
@@ -567,7 +575,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 9680
+   "stars": 9682
   },
   {
    "name": "rustls",
@@ -575,7 +583,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 7945
+   "stars": 7946
   },
   {
    "name": "KubeEdge",
@@ -599,7 +607,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 5468
+   "stars": 5469
   },
   {
    "name": "The Sleuth Kit",
@@ -738,9 +746,9 @@
    "stars": 116
   }
  ],
- "prs": 224,
+ "prs": 225,
  "merged": 127,
- "orgs": 92,
+ "orgs": 93,
  "merged_orgs": [
   "NVIDIA",
   "Microsoft",
@@ -794,10 +802,10 @@
  "review_orgs": [
   "Go",
   "Mermaid",
+  "Django",
   "crewAI",
   "mitmproxy",
-  "Manim Community",
-  "Python Software Foundation"
+  "Manim Community"
  ],
  "listed_in": [
   {
@@ -806,7 +814,7 @@
    "url": "https://github.com/NousResearch/hermes-agent",
    "kind": "integration",
    "owner": "Nous Research",
-   "stars": 273930
+   "stars": 274044
   },
   {
    "name": "Awesome Chatgpt Zh",
@@ -814,7 +822,7 @@
    "url": "https://github.com/EmbraceAGI/awesome-chatgpt-zh",
    "kind": "list",
    "owner": "EmbraceAGI",
-   "stars": 11954
+   "stars": 11955
   },
   {
    "name": "LLM Engineer Toolkit",
@@ -830,7 +838,7 @@
    "url": "https://github.com/yzfly/Awesome-MCP-ZH",
    "kind": "list",
    "owner": "云中江树",
-   "stars": 7925
+   "stars": 7927
   },
   {
    "name": "Raycast Store",
@@ -838,7 +846,7 @@
    "url": "https://github.com/raycast/extensions",
    "kind": "integration",
    "owner": "Raycast",
-   "stars": 7899
+   "stars": 7901
   },
   {
    "name": "Awesome LLMOps",
@@ -854,7 +862,7 @@
    "url": "https://github.com/tonyzedginidze/awesome-opensource-ai",
    "kind": "list",
    "owner": "Tony Zedginidze",
-   "stars": 5123
+   "stars": 5124
   },
   {
    "name": "Awesome AI Coding Tools",
@@ -862,7 +870,7 @@
    "url": "https://github.com/ai-for-developers/awesome-ai-coding-tools",
    "kind": "list",
    "owner": "AI For Developers",
-   "stars": 2368
+   "stars": 2369
   },
   {
    "name": "Awesome LLM Compression",
@@ -878,7 +886,7 @@
    "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
    "kind": "list",
    "owner": "HOL (Hashgraph Online)",
-   "stars": 1697
+   "stars": 1698
   },
   {
    "name": "Awesome MCP Servers",
@@ -886,7 +894,7 @@
    "url": "https://github.com/TensorBlock/awesome-mcp-servers",
    "kind": "list",
    "owner": "TensorBlock",
-   "stars": 1386
+   "stars": 1387
   },
   {
    "name": "Awesome LLM RAG",
@@ -902,7 +910,7 @@
    "url": "https://github.com/Jenqyang/Awesome-AI-Agents",
    "kind": "list",
    "owner": "Zhengyang Hou",
-   "stars": 1290
+   "stars": 1291
   },
   {
    "name": "Awesome AI Plugins",
@@ -910,7 +918,7 @@
    "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
    "kind": "list",
    "owner": "HOL (Hashgraph Online)",
-   "stars": 1191
+   "stars": 1192
   },
   {
    "name": "Awesome Gemini CLI",
@@ -918,7 +926,15 @@
    "url": "https://github.com/Piebald-AI/awesome-gemini-cli",
    "kind": "list",
    "owner": "Piebald",
-   "stars": 785
+   "stars": 783
+  },
+  {
+   "name": "Toolsdk MCP Registry",
+   "full": "toolsdk-ai/toolsdk-mcp-registry",
+   "url": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+   "kind": "integration",
+   "owner": "toolsdk.ai",
+   "stars": 680
   },
   {
    "name": "Awesome Memory For Agents",
@@ -927,14 +943,6 @@
    "kind": "list",
    "owner": "TsinghuaC3I",
    "stars": 678
-  },
-  {
-   "name": "Toolsdk MCP Registry",
-   "full": "toolsdk-ai/toolsdk-mcp-registry",
-   "url": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
-   "kind": "integration",
-   "owner": "toolsdk.ai",
-   "stars": 676
   },
   {
    "name": "Azure OpenAI LLM Notes",
@@ -950,7 +958,7 @@
    "url": "https://github.com/acvnace/awesome-vibe-coding-resources",
    "kind": "list",
    "owner": "acvnace",
-   "stars": 415
+   "stars": 416
   },
   {
    "name": "Awesome Context Engineering",
@@ -966,7 +974,7 @@
    "url": "https://github.com/GetBindu/awesome-claude-code-and-skills",
    "kind": "list",
    "owner": "getbindu.com",
-   "stars": 227
+   "stars": 226
   },
   {
    "name": "Awesome MCP Servers",
@@ -990,12 +998,12 @@
    "url": "https://github.com/Sami-Uysal/awesome-open-ai-developer-tools",
    "kind": "list",
    "owner": "Sami Uysal",
-   "stars": 95
+   "stars": 94
   }
  ],
  "llmslim": {
   "version": "0.12.0",
-  "downloads_week": 477,
+  "downloads_week": 498,
   "stars": 27
  },
  "fresh": [
@@ -1011,5 +1019,5 @@
    "created": "2026-10-23"
   }
  ],
- "fingerprint": "prs=263;merged=148;open=88;repos=215;newest=vendir;llmslim=0.12.0"
+ "fingerprint": "prs=264;merged=148;open=89;repos=216;newest=django;llmslim=0.12.0"
 }
