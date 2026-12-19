@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="236 pull requests to 96 organisations, 130 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="240 pull requests to 97 organisations, 130 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 236 pull requests</b> (130 merged), grouped by organisation</summary>
+<summary><b>All 240 pull requests</b> (130 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -76,7 +76,7 @@
 - `open` [fix(checkpoint): stop training at the next step after a failed background save](https://github.com/NVIDIA-NeMo/RL/pull/4729) <sub>NVIDIA-NeMo/RL#4729</sub>
 - `open` [fix(nemo-gym): read env.nemo_gym.spinup_timeout for sharded startup](https://github.com/NVIDIA-NeMo/RL/pull/4751) <sub>NVIDIA-NeMo/RL#4751</sub>
 
-**Microsoft** &nbsp;<sub>4 merged of 10</sub>
+**Microsoft** &nbsp;<sub>4 merged of 11</sub>
 
 - `merged` [fix(sleep): enforce max_tokens_per_night in the nightly cycle](https://github.com/microsoft/SkillOpt/pull/317) <sub>microsoft/SkillOpt#317</sub>
 - `merged` [MAINT: Make uv the default pre-commit hook installer](https://github.com/microsoft/PyRIT/pull/3318) <sub>microsoft/PyRIT#3318</sub>
@@ -85,6 +85,7 @@
 - `open` [fix(deployment): make rmtconfig file updates exclusive and atomic](https://github.com/microsoft/physical-ai-toolchain/pull/1944) <sub>microsoft/physical-ai-toolchain#1944</sub>
 - `open` [Restore process creation functions in pydevd.stoptrace()](https://github.com/microsoft/debugpy/pull/2085) <sub>microsoft/debugpy#2085</sub>
 - `open` [(api-extractor) Fix handling of exported `var` declarations](https://github.com/microsoft/rushstack/pull/6155) <sub>microsoft/rushstack#6155</sub>
+- `open` [Preserve legacy WordArt text when converting DOCX files](https://github.com/microsoft/markitdown/pull/3092) <sub>microsoft/markitdown#3092</sub>
 - `closed` [Time out idle connections to the auth code receiver](https://github.com/AzureAD/microsoft-authentication-library-for-python/pull/971) <sub>AzureAD/microsoft-authentication-library-for-python#971</sub>
 - `closed` [fix(openapi3): emit SSE response examples on OpenAPI 3.2.0](https://github.com/microsoft/typespec/pull/12291) <sub>microsoft/typespec#12291</sub>
 - `closed` [fix(openapi3): warn when a server variable with enum values has no default](https://github.com/microsoft/typespec/pull/12302) <sub>microsoft/typespec#12302</sub>
@@ -111,7 +112,7 @@
 - `open` [(unplugin) Rename Vite chunks that link to the StyleX CSS when it changes](https://github.com/meta/stylex/pull/1962) <sub>meta/stylex#1962</sub>
 - `open` [(lexical-react)(lexical-playground) Bug Fix: Keep the arrow key highlight when a typeahead menu scrolls under the mouse](https://github.com/meta/lexical/pull/9391) <sub>meta/lexical#9391</sub>
 
-**AWS** &nbsp;<sub>16 merged of 19</sub>
+**AWS** &nbsp;<sub>16 merged of 20</sub>
 
 - `merged` [refactor(395): remove the remaining dead confusion-matrix paths](https://github.com/awslabs/stickler/pull/398) <sub>awslabs/stickler#398</sub>
 - `merged` [fix(core): reject checkpoints at virtual child ids](https://github.com/aws/aws-durable-execution-sdk-python/pull/778) <sub>aws/aws-durable-execution-sdk-python#778</sub>
@@ -130,6 +131,7 @@
 - `merged` [fix(E3695): Allow redis EngineVersion 6.x on CacheCluster](https://github.com/aws-cloudformation/cfn-lint/pull/4906) <sub>aws-cloudformation/cfn-lint#4906</sub>
 - `merged` [fix(E3615): Allow a CloudWatch alarm Period of 20](https://github.com/aws-cloudformation/cfn-lint/pull/4905) <sub>aws-cloudformation/cfn-lint#4905</sub>
 - `open` [Torch: allow `enable_checkpointing=False` in trainer_kwargs](https://github.com/awslabs/gluonts/pull/3359) <sub>awslabs/gluonts#3359</sub>
+- `open` [feat: allow Enum and Literal labels in required_match](https://github.com/awslabs/stickler/pull/763) <sub>awslabs/stickler#763</sub>
 - `closed` [fix(serve): let ModelBuilder.register() omit content and response types](https://github.com/aws/sagemaker-python-sdk/pull/6486) <sub>aws/sagemaker-python-sdk#6486</sub>
 - `closed` [fix(340): read and check Stickler extensions inside $defs](https://github.com/awslabs/stickler/pull/402) <sub>awslabs/stickler#402</sub>
 
@@ -160,7 +162,7 @@
 - `merged` [fix: align report tables using Unicode character widths](https://github.com/capitalone/datacompy/pull/589) <sub>capitalone/datacompy#589</sub>
 - `merged` [fix: declare UTF-8 consistently in saved HTML reports](https://github.com/capitalone/datacompy/pull/588) <sub>capitalone/datacompy#588</sub>
 
-**Apache** &nbsp;<sub>12 merged of 24</sub>
+**Apache** &nbsp;<sub>12 merged of 25</sub>
 
 - `merged` [(Issue 1154)(consumer) Fix bogus values in the processing time metric](https://github.com/apache/pulsar-client-go/pull/1550) <sub>apache/pulsar-client-go#1550</sub>
 - `merged` [(Go SDK) Fix generic registration of anonymous struct types](https://github.com/apache/beam/pull/40649) <sub>apache/beam#40649</sub>
@@ -181,10 +183,11 @@
 - `open` [(Python) Respect without_defaults in Top.Of with the global window](https://github.com/apache/beam/pull/41570) <sub>apache/beam#41570</sub>
 - `open` [Treat missing null value counts as unknown in the strict metrics evaluator](https://github.com/apache/iceberg-python/pull/4472) <sub>apache/iceberg-python#4472</sub>
 - `open` [Expand local YAML includes in junction elements](https://github.com/apache/buildstream/pull/2237) <sub>apache/buildstream#2237</sub>
-- `open` [WIP: Sort bst show --order alpha by the full element name](https://github.com/apache/buildstream/pull/2243) <sub>apache/buildstream#2243</sub>
-- `open` [WIP: Create missing directories when exporting logs for nested elements](https://github.com/apache/buildstream/pull/2242) <sub>apache/buildstream#2242</sub>
-- `open` [WIP: Resolve variables in element overrides included from a subproject](https://github.com/apache/buildstream/pull/2241) <sub>apache/buildstream#2241</sub>
-- `open` [WIP: Preserve the full expression when expanding deep variable references](https://github.com/apache/buildstream/pull/2240) <sub>apache/buildstream#2240</sub>
+- `open` [Expand element globs inside explicitly named junctions](https://github.com/apache/buildstream/pull/2244) <sub>apache/buildstream#2244</sub>
+- `open` [Sort bst show --order alpha by the full element name](https://github.com/apache/buildstream/pull/2243) <sub>apache/buildstream#2243</sub>
+- `open` [Create missing directories when exporting logs for nested elements](https://github.com/apache/buildstream/pull/2242) <sub>apache/buildstream#2242</sub>
+- `open` [Resolve variables in element overrides included from a subproject](https://github.com/apache/buildstream/pull/2241) <sub>apache/buildstream#2241</sub>
+- `open` [Preserve the full expression when expanding deep variable references](https://github.com/apache/buildstream/pull/2240) <sub>apache/buildstream#2240</sub>
 - `open` [Report missing junction workspaces and allow closing them when project loading fails](https://github.com/apache/buildstream/pull/2238) <sub>apache/buildstream#2238</sub>
 
 **OpenTelemetry** &nbsp;<sub>2 merged of 2</sub>
@@ -410,6 +413,10 @@
 **Go** &nbsp;<sub>1 in review</sub>
 
 - `open` [go/ast: keep trailing comments inside their enclosing declaration](https://github.com/golang/go/pull/84138) <sub>golang/go#84138</sub>
+
+**LocalSend** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix(windows): preserve portable settings when extracting a ZIP update](https://github.com/localsend/localsend/pull/3899) <sub>localsend/localsend#3899</sub>
 
 **Mermaid** &nbsp;<sub>1 in review</sub>
 
