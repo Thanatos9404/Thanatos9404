@@ -1,5 +1,5 @@
 {
- "repos": 141,
+ "repos": 144,
  "org_list": [
   {
    "name": "NVIDIA",
@@ -7,7 +7,7 @@
    "merged": 3,
    "prs": 5,
    "open": 2,
-   "stars": 36155
+   "stars": 36175
   },
   {
    "name": "Microsoft",
@@ -15,7 +15,7 @@
    "merged": 4,
    "prs": 10,
    "open": 3,
-   "stars": 43410
+   "stars": 43417
   },
   {
    "name": "Google",
@@ -23,7 +23,7 @@
    "merged": 2,
    "prs": 5,
    "open": 2,
-   "stars": 12050
+   "stars": 12052
   },
   {
    "name": "Meta",
@@ -31,7 +31,7 @@
    "merged": 6,
    "prs": 11,
    "open": 5,
-   "stars": 117331
+   "stars": 117333
   },
   {
    "name": "AWS",
@@ -39,7 +39,7 @@
    "merged": 16,
    "prs": 19,
    "open": 1,
-   "stars": 13266
+   "stars": 13265
   },
   {
    "name": "IBM",
@@ -71,7 +71,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 5024
+   "stars": 5025
   },
   {
    "name": "Capital One",
@@ -85,9 +85,9 @@
    "name": "Apache",
    "logo": "apache",
    "merged": 12,
-   "prs": 20,
-   "open": 8,
-   "stars": 84704
+   "prs": 24,
+   "open": 12,
+   "stars": 84707
   },
   {
    "name": "OpenTelemetry",
@@ -111,7 +111,7 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 73142
+   "stars": 73148
   },
   {
    "name": "Pydantic",
@@ -119,7 +119,7 @@
    "merged": 2,
    "prs": 3,
    "open": 0,
-   "stars": 26397
+   "stars": 26403
   },
   {
    "name": "Docling",
@@ -127,7 +127,7 @@
    "merged": 3,
    "prs": 3,
    "open": 0,
-   "stars": 72480
+   "stars": 72485
   },
   {
    "name": "Mozilla.ai",
@@ -143,7 +143,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 3832
+   "stars": 3833
   },
   {
    "name": "Pyodide",
@@ -159,15 +159,15 @@
    "merged": 1,
    "prs": 3,
    "open": 2,
-   "stars": 8639
+   "stars": 8640
   },
   {
    "name": "Nous Research",
    "logo": "NousResearch",
    "merged": 3,
-   "prs": 3,
-   "open": 0,
-   "stars": 274442
+   "prs": 4,
+   "open": 1,
+   "stars": 274515
   },
   {
    "name": "nvm",
@@ -175,7 +175,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 96472
+   "stars": 96474
   },
   {
    "name": "jadx",
@@ -183,7 +183,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 52392
+   "stars": 52395
   },
   {
    "name": "Plotly",
@@ -191,7 +191,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 43538
+   "stars": 43540
   },
   {
    "name": "Emscripten",
@@ -207,7 +207,7 @@
    "merged": 1,
    "prs": 2,
    "open": 0,
-   "stars": 27020
+   "stars": 27019
   },
   {
    "name": "OpenAPI Tools",
@@ -231,7 +231,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 23531
+   "stars": 23530
   },
   {
    "name": "Hermes WebUI",
@@ -239,7 +239,7 @@
    "merged": 2,
    "prs": 2,
    "open": 0,
-   "stars": 19867
+   "stars": 19869
   },
   {
    "name": "Kivy",
@@ -255,7 +255,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 7949
+   "stars": 7951
   },
   {
    "name": "Raycast",
@@ -287,7 +287,7 @@
    "merged": 1,
    "prs": 2,
    "open": 1,
-   "stars": 5982
+   "stars": 5983
   },
   {
    "name": "EvoScientist",
@@ -314,20 +314,20 @@
    "stars": 3440
   },
   {
+   "name": "Future AGI",
+   "logo": "future-agi",
+   "merged": 1,
+   "prs": 1,
+   "open": 0,
+   "stars": 3380
+  },
+  {
    "name": "Powertools for AWS",
    "logo": "aws-powertools",
    "merged": 2,
    "prs": 2,
    "open": 0,
    "stars": 3305
-  },
-  {
-   "name": "Future AGI",
-   "logo": "future-agi",
-   "merged": 1,
-   "prs": 1,
-   "open": 0,
-   "stars": 3270
   },
   {
    "name": "Carvel",
@@ -359,7 +359,7 @@
    "merged": 1,
    "prs": 1,
    "open": 0,
-   "stars": 701
+   "stars": 703
   },
   {
    "name": "Dapr",
@@ -394,12 +394,28 @@
    "stars": 10
   },
   {
+   "name": "GitHub",
+   "logo": "github",
+   "merged": 0,
+   "prs": 1,
+   "open": 1,
+   "stars": 176538
+  },
+  {
+   "name": "Bootstrap",
+   "logo": "twbs",
+   "merged": 0,
+   "prs": 1,
+   "open": 1,
+   "stars": 175218
+  },
+  {
    "name": "Go",
    "logo": "golang",
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 138368
+   "stars": 138370
   },
   {
    "name": "Mermaid",
@@ -407,7 +423,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 91591
+   "stars": 91592
   },
   {
    "name": "Django",
@@ -415,7 +431,15 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 90224
+   "stars": 90228
+  },
+  {
+   "name": "Chart.js",
+   "logo": "chartjs",
+   "merged": 0,
+   "prs": 2,
+   "open": 2,
+   "stars": 67868
   },
   {
    "name": "crewAI",
@@ -423,7 +447,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 62040
+   "stars": 62050
   },
   {
    "name": "mitmproxy",
@@ -431,7 +455,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 47768
+   "stars": 47773
   },
   {
    "name": "Manim Community",
@@ -439,7 +463,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 44497
+   "stars": 44511
   },
   {
    "name": "Python Software Foundation",
@@ -447,7 +471,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 42327
+   "stars": 42326
   },
   {
    "name": "Claude Code Templates",
@@ -455,7 +479,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 35127
+   "stars": 35130
   },
   {
    "name": "Poetry",
@@ -463,7 +487,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 34307
+   "stars": 34308
   },
   {
    "name": "NumPy",
@@ -471,7 +495,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 33704
+   "stars": 33707
   },
   {
    "name": "Hugging Face",
@@ -479,7 +503,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 33700
+   "stars": 33701
   },
   {
    "name": "Lightning AI",
@@ -503,7 +527,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 28647
+   "stars": 28650
   },
   {
    "name": "Locust",
@@ -511,7 +535,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 28364
+   "stars": 28365
   },
   {
    "name": "triton-lang",
@@ -519,7 +543,7 @@
    "merged": 0,
    "prs": 2,
    "open": 2,
-   "stars": 20782
+   "stars": 20783
   },
   {
    "name": "KaTeX",
@@ -543,7 +567,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 14101
+   "stars": 14102
   },
   {
    "name": "Open Asset Import Library",
@@ -551,7 +575,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 13396
+   "stars": 13397
   },
   {
    "name": "OpenLayers",
@@ -567,7 +591,7 @@
    "merged": 0,
    "prs": 1,
    "open": 0,
-   "stars": 11180
+   "stars": 11186
   },
   {
    "name": "Cython",
@@ -671,7 +695,7 @@
    "merged": 0,
    "prs": 1,
    "open": 1,
-   "stars": 1036
+   "stars": 1037
   },
   {
    "name": "conda-forge",
@@ -746,9 +770,9 @@
    "stars": 116
   }
  ],
- "prs": 227,
+ "prs": 236,
  "merged": 130,
- "orgs": 93,
+ "orgs": 96,
  "merged_orgs": [
   "NVIDIA",
   "Microsoft",
@@ -789,8 +813,8 @@
   "EvoScientist",
   "Coraza",
   "Coverage.py",
-  "Powertools for AWS",
   "Future AGI",
+  "Powertools for AWS",
   "Carvel",
   "ZNC",
   "Bikeshed",
@@ -801,12 +825,12 @@
   "Privateer Project"
  ],
  "review_orgs": [
+  "GitHub",
+  "Bootstrap",
   "Go",
   "Mermaid",
   "Django",
-  "crewAI",
-  "mitmproxy",
-  "Manim Community"
+  "Chart.js"
  ],
  "listed_in": [
   {
@@ -815,7 +839,7 @@
    "url": "https://github.com/NousResearch/hermes-agent",
    "kind": "integration",
    "owner": "Nous Research",
-   "stars": 274442
+   "stars": 274515
   },
   {
    "name": "Awesome Chatgpt Zh",
@@ -839,7 +863,7 @@
    "url": "https://github.com/yzfly/Awesome-MCP-ZH",
    "kind": "list",
    "owner": "云中江树",
-   "stars": 7929
+   "stars": 7928
   },
   {
    "name": "Raycast Store",
@@ -855,7 +879,7 @@
    "url": "https://github.com/tensorchord/Awesome-LLMOps",
    "kind": "list",
    "owner": "TensorChord",
-   "stars": 5990
+   "stars": 5991
   },
   {
    "name": "Awesome Opensource AI",
@@ -887,7 +911,7 @@
    "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
    "kind": "list",
    "owner": "HOL (Hashgraph Online)",
-   "stars": 1701
+   "stars": 1702
   },
   {
    "name": "Awesome MCP Servers",
@@ -919,7 +943,7 @@
    "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
    "kind": "list",
    "owner": "HOL (Hashgraph Online)",
-   "stars": 1196
+   "stars": 1199
   },
   {
    "name": "Awesome Gemini CLI",
@@ -935,7 +959,7 @@
    "url": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
    "kind": "integration",
    "owner": "toolsdk.ai",
-   "stars": 701
+   "stars": 703
   },
   {
    "name": "Awesome Memory For Agents",
@@ -959,7 +983,7 @@
    "url": "https://github.com/acvnace/awesome-vibe-coding-resources",
    "kind": "list",
    "owner": "acvnace",
-   "stars": 419
+   "stars": 420
   },
   {
    "name": "Awesome Context Engineering",
@@ -983,7 +1007,7 @@
    "url": "https://github.com/mcpHQ/awesome-mcp-servers",
    "kind": "list",
    "owner": "mcpHQ",
-   "stars": 169
+   "stars": 181
   },
   {
    "name": "Awesome Pydantic AI",
@@ -1020,5 +1044,5 @@
    "created": "2026-10-23"
   }
  ],
- "fingerprint": "prs=267;merged=151;open=88;repos=217;newest=Chart.js;llmslim=0.12.0"
+ "fingerprint": "prs=275;merged=151;open=96;repos=219;newest=bootstrap;llmslim=0.12.0"
 }
