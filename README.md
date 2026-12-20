@@ -45,8 +45,9 @@
 </p>
 
 <details>
-<summary><b>More projects</b> (8)</summary>
+<summary><b>More projects</b> (9)</summary>
 
+- **[baatboard](https://github.com/Thanatos9404/baatboard)** <sub>new</sub> An offline English and Hindi communication board for two people. Point, spell, listen and correct a misunderstanding. [Live](https://baatboard.vercel.app/)
 - **[Ruko](https://github.com/Thanatos9404/ruko)** <sub>new</sub> A voice check of about a minute that stops a payment scam before the money leaves. Built on Bolna for the Bolna x YC Symphony Buildathon. [Live](https://ruko-symphony.vercel.app)
 - **[Ringback](https://github.com/Thanatos9404/ringback-releases)** A phone call when your coding agent needs you.
 - **[RuleDost](https://ruledost.vercel.app)** Hackathon rules, decoded with receipts.
@@ -60,13 +61,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="240 pull requests to 97 organisations, 131 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="261 pull requests to 98 organisations, 132 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 240 pull requests</b> (131 merged), grouped by organisation</summary>
+<summary><b>All 261 pull requests</b> (132 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -76,7 +77,7 @@
 - `open` [fix(checkpoint): stop training at the next step after a failed background save](https://github.com/NVIDIA-NeMo/RL/pull/4729) <sub>NVIDIA-NeMo/RL#4729</sub>
 - `open` [fix(nemo-gym): read env.nemo_gym.spinup_timeout for sharded startup](https://github.com/NVIDIA-NeMo/RL/pull/4751) <sub>NVIDIA-NeMo/RL#4751</sub>
 
-**Microsoft** &nbsp;<sub>4 merged of 11</sub>
+**Microsoft** &nbsp;<sub>4 merged of 13</sub>
 
 - `merged` [fix(sleep): enforce max_tokens_per_night in the nightly cycle](https://github.com/microsoft/SkillOpt/pull/317) <sub>microsoft/SkillOpt#317</sub>
 - `merged` [MAINT: Make uv the default pre-commit hook installer](https://github.com/microsoft/PyRIT/pull/3318) <sub>microsoft/PyRIT#3318</sub>
@@ -86,6 +87,8 @@
 - `open` [Restore process creation functions in pydevd.stoptrace()](https://github.com/microsoft/debugpy/pull/2085) <sub>microsoft/debugpy#2085</sub>
 - `open` [(api-extractor) Fix handling of exported `var` declarations](https://github.com/microsoft/rushstack/pull/6155) <sub>microsoft/rushstack#6155</sub>
 - `open` [Preserve legacy WordArt text when converting DOCX files](https://github.com/microsoft/markitdown/pull/3092) <sub>microsoft/markitdown#3092</sub>
+- `open` [Keep apostrophes in truncated string and bytes previews](https://github.com/microsoft/debugpy/pull/2140) <sub>microsoft/debugpy#2140</sub>
+- `open` [Preserve indentation-only edits in the Copilot apply_patch tool](https://github.com/microsoft/vscode/pull/354394) <sub>microsoft/vscode#354394</sub>
 - `closed` [Time out idle connections to the auth code receiver](https://github.com/AzureAD/microsoft-authentication-library-for-python/pull/971) <sub>AzureAD/microsoft-authentication-library-for-python#971</sub>
 - `closed` [fix(openapi3): emit SSE response examples on OpenAPI 3.2.0](https://github.com/microsoft/typespec/pull/12291) <sub>microsoft/typespec#12291</sub>
 - `closed` [fix(openapi3): warn when a server variable with enum values has no default](https://github.com/microsoft/typespec/pull/12302) <sub>microsoft/typespec#12302</sub>
@@ -162,8 +165,9 @@
 - `merged` [fix: align report tables using Unicode character widths](https://github.com/capitalone/datacompy/pull/589) <sub>capitalone/datacompy#589</sub>
 - `merged` [fix: declare UTF-8 consistently in saved HTML reports](https://github.com/capitalone/datacompy/pull/588) <sub>capitalone/datacompy#588</sub>
 
-**Apache** &nbsp;<sub>12 merged of 25</sub>
+**Apache** &nbsp;<sub>13 merged of 27</sub>
 
+- `merged` [Stop re-hashing node source on every execution (OpenTelemetry, caching)](https://github.com/apache/hamilton/pull/1756) <sub>apache/hamilton#1756</sub>
 - `merged` [(Issue 1154)(consumer) Fix bogus values in the processing time metric](https://github.com/apache/pulsar-client-go/pull/1550) <sub>apache/pulsar-client-go#1550</sub>
 - `merged` [(Go SDK) Fix generic registration of anonymous struct types](https://github.com/apache/beam/pull/40649) <sub>apache/beam#40649</sub>
 - `merged` [(Python) Only give an unknown option a value that directly follows it](https://github.com/apache/beam/pull/40647) <sub>apache/beam#40647</sub>
@@ -176,7 +180,6 @@
 - `merged` [(Python) Match the output path of file-based sinks literally](https://github.com/apache/beam/pull/41569) <sub>apache/beam#41569</sub>
 - `merged` [Don't keep workspace mtimes in the files of an artifact](https://github.com/apache/buildstream/pull/2229) <sub>apache/buildstream#2229</sub>
 - `merged` [(Python) Support fractional delays in AfterProcessingTime](https://github.com/apache/beam/pull/41575) <sub>apache/beam#41575</sub>
-- `open` [Stop re-hashing node source on every execution (OpenTelemetry, caching)](https://github.com/apache/hamilton/pull/1756) <sub>apache/hamilton#1756</sub>
 - `open` [Require pandera>=0.27 and un-xfail the dask series test](https://github.com/apache/hamilton/pull/1770) <sub>apache/hamilton#1770</sub>
 - `open` [fix(timeline): apply progress and emphasis label formatter](https://github.com/apache/echarts/pull/21795) <sub>apache/echarts#21795</sub>
 - `open` [(Python) Build nested rows for struct values in pyarrow batch converters](https://github.com/apache/beam/pull/41201) <sub>apache/beam#41201</sub>
@@ -189,25 +192,36 @@
 - `open` [Resolve variables in element overrides included from a subproject](https://github.com/apache/buildstream/pull/2241) <sub>apache/buildstream#2241</sub>
 - `open` [Preserve the full expression when expanding deep variable references](https://github.com/apache/buildstream/pull/2240) <sub>apache/buildstream#2240</sub>
 - `open` [Report missing junction workspaces and allow closing them when project loading fails](https://github.com/apache/buildstream/pull/2238) <sub>apache/buildstream#2238</sub>
+- `open` [fix(pydevlake): retry rate-limited requests without repeating pagination](https://github.com/apache/devlake/pull/9543) <sub>apache/devlake#9543</sub>
+- `open` [Allow workspace subdirectories in the user configuration](https://github.com/apache/buildstream/pull/2245) <sub>apache/buildstream#2245</sub>
 
-**OpenTelemetry** &nbsp;<sub>2 merged of 2</sub>
+**OpenTelemetry** &nbsp;<sub>2 merged of 4</sub>
 
 - `merged` [fix(dspy): record agent finish reasons for ReAct and ReActV2](https://github.com/open-telemetry/opentelemetry-python-genai/pull/885) <sub>open-telemetry/opentelemetry-python-genai#885</sub>
 - `merged` [fix(langchain): record dict-form assistant messages on workflow and agent spans](https://github.com/open-telemetry/opentelemetry-python-genai/pull/881) <sub>open-telemetry/opentelemetry-python-genai#881</sub>
+- `open` [fix(langchain): preserve message iterators in workflow and agent callbacks](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1334) <sub>open-telemetry/opentelemetry-python-genai#1334</sub>
+- `open` [fix(langchain): finish chat spans for messages with explicit roles](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1333) <sub>open-telemetry/opentelemetry-python-genai#1333</sub>
 
-**Jupyter** &nbsp;<sub>3 merged of 5</sub>
+**Jupyter** &nbsp;<sub>3 merged of 9</sub>
 
 - `merged` [Use UTF-8 for text file I/O](https://github.com/jupyter-server/jupyverse/pull/671) <sub>jupyter-server/jupyverse#671</sub>
 - `merged` [Fix /api/me permissions in fps-auth-jupyterhub](https://github.com/jupyter-server/jupyverse/pull/670) <sub>jupyter-server/jupyverse#670</sub>
 - `merged` [Drop the hatchling 1.32.3 workaround](https://github.com/jupyterlab/hatch-jupyter-builder/pull/152) <sub>jupyterlab/hatch-jupyter-builder#152</sub>
 - `open` [Explain the missing yjs plugin when kernels.require_yjs is set](https://github.com/jupyter-server/jupyverse/pull/672) <sub>jupyter-server/jupyverse#672</sub>
 - `open` [Return a JSON body for contents API 404 errors](https://github.com/jupyter-server/jupyter_server/pull/1711) <sub>jupyter-server/jupyter_server#1711</sub>
+- `open` [Keep Jupyverse responsive during notebook exports](https://github.com/jupyter-server/jupyverse/pull/697) <sub>jupyter-server/jupyverse#697</sub>
+- `open` [Restore the JupyterLab 3 migration tests](https://github.com/jupyterlab/hatch-jupyter-builder/pull/155) <sub>jupyterlab/hatch-jupyter-builder#155</sub>
+- `open` [Support extra JupyterLab extension directories](https://github.com/jupyter-server/jupyverse/pull/696) <sub>jupyter-server/jupyverse#696</sub>
+- `open` [Skip pre-commit hook installation when .git/hooks is unavailable](https://github.com/jupyterlab/hatch-jupyter-builder/pull/154) <sub>jupyterlab/hatch-jupyter-builder#154</sub>
 
-**Prometheus** &nbsp;<sub>1 merged of 3</sub>
+**Prometheus** &nbsp;<sub>1 merged of 6</sub>
 
 - `merged` [web: log HTTP server errors through the provided slog logger](https://github.com/prometheus/exporter-toolkit/pull/461) <sub>prometheus/exporter-toolkit#461</sub>
 - `open` [Accept label keyword arguments in remove()](https://github.com/prometheus/client_python/pull/1227) <sub>prometheus/client_python#1227</sub>
 - `open` [web: escape page title and consoles link in the UI index](https://github.com/prometheus/prometheus/pull/20078) <sub>prometheus/prometheus#20078</sub>
+- `open` [Keep all OpenMetrics samples when the timestamp changes](https://github.com/prometheus/client_python/pull/1307) <sub>prometheus/client_python#1307</sub>
+- `open` [promtool: preserve explicit Unix epoch timestamps when pushing metrics](https://github.com/prometheus/prometheus/pull/20944) <sub>prometheus/prometheus#20944</sub>
+- `open` [bootstrap: return build info registration errors instead of panicking](https://github.com/prometheus/exporter-toolkit/pull/505) <sub>prometheus/exporter-toolkit#505</sub>
 
 **Pydantic** &nbsp;<sub>2 merged of 3</sub>
 
@@ -232,10 +246,12 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>2 merged of 2</sub>
+**Pyodide** &nbsp;<sub>2 merged of 4</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
+- `open` [Preserve bytecode-only modules when compiling a wheel twice](https://github.com/pyodide/pyodide-build/pull/460) <sub>pyodide/pyodide-build#460</sub>
+- `open` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
 
 **Containers** &nbsp;<sub>1 merged of 3</sub>
 
@@ -267,11 +283,12 @@
 
 - `merged` [Show cell diffs for Jupyter notebooks read from stdin](https://github.com/psf/black/pull/5888) <sub>psf/black#5888</sub>
 
-**Emscripten** &nbsp;<sub>3 merged of 3</sub>
+**Emscripten** &nbsp;<sub>3 merged of 4</sub>
 
 - `merged` [Fix the status message for counted main loop blockers](https://github.com/emscripten-core/emscripten/pull/28177) <sub>emscripten-core/emscripten#28177</sub>
 - `merged` [Fix emscripten_get_exported_function for names that are not exported](https://github.com/emscripten-core/emscripten/pull/28207) <sub>emscripten-core/emscripten#28207</sub>
 - `merged` [(docs) Add Yashvardhan Thanvi to AUTHORS. NFC](https://github.com/emscripten-core/emscripten/pull/28682) <sub>emscripten-core/emscripten#28682</sub>
+- `open` [(GL) Unbind a current WebGL context when destroying it](https://github.com/emscripten-core/emscripten/pull/28704) <sub>emscripten-core/emscripten#28704</sub>
 
 **Angular** &nbsp;<sub>1 merged of 2</sub>
 
@@ -357,28 +374,36 @@
 - `merged` [fix(seclang): use slash paths for fs.FS include roots on Windows](https://github.com/corazawaf/coraza/pull/1784) <sub>corazawaf/coraza#1784</sub>
 - `open` [fix(operators): accept absolute Windows paths in @pmFromFile and @ipMatchFromFile](https://github.com/corazawaf/coraza/pull/1802) <sub>corazawaf/coraza#1802</sub>
 
-**Coverage.py** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix: escape file names once on the HTML index pages](https://github.com/coveragepy/coveragepy/pull/2343) <sub>coveragepy/coveragepy#2343</sub>
-
 **Future AGI** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
+
+**Coverage.py** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix: escape file names once on the HTML index pages](https://github.com/coveragepy/coveragepy/pull/2343) <sub>coveragepy/coveragepy#2343</sub>
 
 **Powertools for AWS** &nbsp;<sub>2 merged of 2</sub>
 
 - `merged` [fix(idempotency): read expiry from expiry_attr in CachePersistenceLayer](https://github.com/aws-powertools/powertools-lambda-python/pull/8606) <sub>aws-powertools/powertools-lambda-python#8606</sub>
 - `merged` [fix(event_handler): strip the HTTP API stage only when rawPath has it](https://github.com/aws-powertools/powertools-lambda-python/pull/8605) <sub>aws-powertools/powertools-lambda-python#8605</sub>
 
-**Carvel** &nbsp;<sub>1 merged of 3</sub>
+**Carvel** &nbsp;<sub>1 merged of 5</sub>
 
 - `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
 - `open` [Let template.replace() target the caller from a loaded module](https://github.com/carvel-dev/ytt/pull/1037) <sub>carvel-dev/ytt#1037</sub>
 - `open` [Report sync failures in --json output](https://github.com/carvel-dev/vendir/pull/499) <sub>carvel-dev/vendir#499</sub>
+- `open` [kctrl: preserve build metadata in default package repository tags](https://github.com/carvel-dev/kapp-controller/pull/1905) <sub>carvel-dev/kapp-controller#1905</sub>
+- `open` [Isolate schema defaults for each array item](https://github.com/carvel-dev/ytt/pull/1039) <sub>carvel-dev/ytt#1039</sub>
 
 **ZNC** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [web: send a nonce-based Content-Security-Policy](https://github.com/znc/znc/pull/2066) <sub>znc/znc#2066</sub>
+
+**Dapr** &nbsp;<sub>1 merged of 3</sub>
+
+- `merged` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
+- `open` [fix(pubsub): preserve fractional seconds in CloudEvent expiration](https://github.com/dapr/components-contrib/pull/4857) <sub>dapr/components-contrib#4857</sub>
+- `open` [Clarify fractional seconds in pub/sub message expiration](https://github.com/dapr/docs/pull/5549) <sub>dapr/docs#5549</sub>
 
 **Bikeshed** &nbsp;<sub>1 merged of 1</sub>
 
@@ -387,10 +412,6 @@
 **toolsdk.ai** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [Add LLMSlim Memory MCP server](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/951) <sub>toolsdk-ai/toolsdk-mcp-registry#951</sub>
-
-**Dapr** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
 
 **Scikit-HEP** &nbsp;<sub>1 merged of 2</sub>
 
@@ -598,6 +619,10 @@
 **deepset** &nbsp;<sub>1 in review</sub>
 
 - `closed` [Add LLMSlim integration (document compressor)](https://github.com/deepset-ai/haystack-integrations/pull/655) <sub>deepset-ai/haystack-integrations#655</sub>
+
+**crate-py** &nbsp;<sub>1 in review</sub>
+
+- `open` [Build and test a CPython 3.14 PyEmscripten wheel](https://github.com/crate-py/rpds/pull/345) <sub>crate-py/rpds#345</sub>
 
 </details>
 <!-- OSS:END -->
