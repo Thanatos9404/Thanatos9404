@@ -61,13 +61,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="261 pull requests to 98 organisations, 132 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="271 pull requests to 99 organisations, 133 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 261 pull requests</b> (132 merged), grouped by organisation</summary>
+<summary><b>All 271 pull requests</b> (133 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -115,7 +115,7 @@
 - `open` [(unplugin) Rename Vite chunks that link to the StyleX CSS when it changes](https://github.com/meta/stylex/pull/1962) <sub>meta/stylex#1962</sub>
 - `open` [(lexical-react)(lexical-playground) Bug Fix: Keep the arrow key highlight when a typeahead menu scrolls under the mouse](https://github.com/meta/lexical/pull/9391) <sub>meta/lexical#9391</sub>
 
-**AWS** &nbsp;<sub>16 merged of 20</sub>
+**AWS** &nbsp;<sub>16 merged of 21</sub>
 
 - `merged` [refactor(395): remove the remaining dead confusion-matrix paths](https://github.com/awslabs/stickler/pull/398) <sub>awslabs/stickler#398</sub>
 - `merged` [fix(core): reject checkpoints at virtual child ids](https://github.com/aws/aws-durable-execution-sdk-python/pull/778) <sub>aws/aws-durable-execution-sdk-python#778</sub>
@@ -135,6 +135,7 @@
 - `merged` [fix(E3615): Allow a CloudWatch alarm Period of 20](https://github.com/aws-cloudformation/cfn-lint/pull/4905) <sub>aws-cloudformation/cfn-lint#4905</sub>
 - `open` [Torch: allow `enable_checkpointing=False` in trainer_kwargs](https://github.com/awslabs/gluonts/pull/3359) <sub>awslabs/gluonts#3359</sub>
 - `open` [feat: allow Enum and Literal labels in required_match](https://github.com/awslabs/stickler/pull/763) <sub>awslabs/stickler#763</sub>
+- `open` [Accept fractional vCPU values in Fargate task definitions](https://github.com/aws-cloudformation/cfn-lint/pull/5228) <sub>aws-cloudformation/cfn-lint#5228</sub>
 - `closed` [fix(serve): let ModelBuilder.register() omit content and response types](https://github.com/aws/sagemaker-python-sdk/pull/6486) <sub>aws/sagemaker-python-sdk#6486</sub>
 - `closed` [fix(340): read and check Stickler extensions inside $defs](https://github.com/awslabs/stickler/pull/402) <sub>awslabs/stickler#402</sub>
 
@@ -202,23 +203,26 @@
 - `open` [fix(langchain): preserve message iterators in workflow and agent callbacks](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1334) <sub>open-telemetry/opentelemetry-python-genai#1334</sub>
 - `open` [fix(langchain): finish chat spans for messages with explicit roles](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1333) <sub>open-telemetry/opentelemetry-python-genai#1333</sub>
 
-**Jupyter** &nbsp;<sub>3 merged of 9</sub>
+**Jupyter** &nbsp;<sub>3 merged of 11</sub>
 
 - `merged` [Use UTF-8 for text file I/O](https://github.com/jupyter-server/jupyverse/pull/671) <sub>jupyter-server/jupyverse#671</sub>
 - `merged` [Fix /api/me permissions in fps-auth-jupyterhub](https://github.com/jupyter-server/jupyverse/pull/670) <sub>jupyter-server/jupyverse#670</sub>
 - `merged` [Drop the hatchling 1.32.3 workaround](https://github.com/jupyterlab/hatch-jupyter-builder/pull/152) <sub>jupyterlab/hatch-jupyter-builder#152</sub>
 - `open` [Explain the missing yjs plugin when kernels.require_yjs is set](https://github.com/jupyter-server/jupyverse/pull/672) <sub>jupyter-server/jupyverse#672</sub>
 - `open` [Return a JSON body for contents API 404 errors](https://github.com/jupyter-server/jupyter_server/pull/1711) <sub>jupyter-server/jupyter_server#1711</sub>
+- `open` [Compare against the backdated file timestamp in test_created_timestamp](https://github.com/jupyter-server/jupyter_server/pull/1781) <sub>jupyter-server/jupyter_server#1781</sub>
+- `open` [Keep the event loop responsive during nbconvert exporter setup](https://github.com/jupyter-server/jupyter_server/pull/1780) <sub>jupyter-server/jupyter_server#1780</sub>
 - `open` [Keep Jupyverse responsive during notebook exports](https://github.com/jupyter-server/jupyverse/pull/697) <sub>jupyter-server/jupyverse#697</sub>
 - `open` [Restore the JupyterLab 3 migration tests](https://github.com/jupyterlab/hatch-jupyter-builder/pull/155) <sub>jupyterlab/hatch-jupyter-builder#155</sub>
 - `open` [Support extra JupyterLab extension directories](https://github.com/jupyter-server/jupyverse/pull/696) <sub>jupyter-server/jupyverse#696</sub>
 - `open` [Skip pre-commit hook installation when .git/hooks is unavailable](https://github.com/jupyterlab/hatch-jupyter-builder/pull/154) <sub>jupyterlab/hatch-jupyter-builder#154</sub>
 
-**Prometheus** &nbsp;<sub>1 merged of 6</sub>
+**Prometheus** &nbsp;<sub>1 merged of 7</sub>
 
 - `merged` [web: log HTTP server errors through the provided slog logger](https://github.com/prometheus/exporter-toolkit/pull/461) <sub>prometheus/exporter-toolkit#461</sub>
 - `open` [Accept label keyword arguments in remove()](https://github.com/prometheus/client_python/pull/1227) <sub>prometheus/client_python#1227</sub>
 - `open` [web: escape page title and consoles link in the UI index](https://github.com/prometheus/prometheus/pull/20078) <sub>prometheus/prometheus#20078</sub>
+- `open` [otlptranslator: preserve histograms with a final +Inf bound when converting to NHCB](https://github.com/prometheus/prometheus/pull/20949) <sub>prometheus/prometheus#20949</sub>
 - `open` [Keep all OpenMetrics samples when the timestamp changes](https://github.com/prometheus/client_python/pull/1307) <sub>prometheus/client_python#1307</sub>
 - `open` [promtool: preserve explicit Unix epoch timestamps when pushing metrics](https://github.com/prometheus/prometheus/pull/20944) <sub>prometheus/prometheus#20944</sub>
 - `open` [bootstrap: return build info registration errors instead of panicking](https://github.com/prometheus/exporter-toolkit/pull/505) <sub>prometheus/exporter-toolkit#505</sub>
@@ -246,10 +250,13 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>2 merged of 4</sub>
+**Pyodide** &nbsp;<sub>2 merged of 7</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
+- `open` [Document how to set a resolver factory on Client subclasses for Python 3.14](https://github.com/pyodide/micropip/pull/336) <sub>pyodide/micropip#336</sub>
+- `open` [Avoid a double slash when joining Simple API index URLs](https://github.com/pyodide/micropip/pull/335) <sub>pyodide/micropip#335</sub>
+- `open` [Apply recipe and host constraints when uv installs build requirements](https://github.com/pyodide/pyodide-build/pull/461) <sub>pyodide/pyodide-build#461</sub>
 - `open` [Preserve bytecode-only modules when compiling a wheel twice](https://github.com/pyodide/pyodide-build/pull/460) <sub>pyodide/pyodide-build#460</sub>
 - `open` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
 
@@ -269,6 +276,11 @@
 **nvm** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [(Fix) `nvm install`: honor nvm options after the version, and `--alias`/`--save` on every install](https://github.com/nvm-sh/nvm/pull/3981) <sub>nvm-sh/nvm#3981</sub>
+
+**Chart.js** &nbsp;<sub>1 merged of 2</sub>
+
+- `merged` [fix: prevent a finished hover animation from restoring stale point options](https://github.com/chartjs/Chart.js/pull/12662) <sub>chartjs/Chart.js#12662</sub>
+- `open` [fix: keep datasets fading out when another is hidden or shown](https://github.com/chartjs/Chart.js/pull/12660) <sub>chartjs/Chart.js#12660</sub>
 
 **jadx** &nbsp;<sub>1 merged of 1</sub>
 
@@ -387,11 +399,12 @@
 - `merged` [fix(idempotency): read expiry from expiry_attr in CachePersistenceLayer](https://github.com/aws-powertools/powertools-lambda-python/pull/8606) <sub>aws-powertools/powertools-lambda-python#8606</sub>
 - `merged` [fix(event_handler): strip the HTTP API stage only when rawPath has it](https://github.com/aws-powertools/powertools-lambda-python/pull/8605) <sub>aws-powertools/powertools-lambda-python#8605</sub>
 
-**Carvel** &nbsp;<sub>1 merged of 5</sub>
+**Carvel** &nbsp;<sub>1 merged of 6</sub>
 
 - `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
 - `open` [Let template.replace() target the caller from a loaded module](https://github.com/carvel-dev/ytt/pull/1037) <sub>carvel-dev/ytt#1037</sub>
 - `open` [Report sync failures in --json output](https://github.com/carvel-dev/vendir/pull/499) <sub>carvel-dev/vendir#499</sub>
+- `open` [Apply overlays in input order across nested files](https://github.com/carvel-dev/ytt/pull/1040) <sub>carvel-dev/ytt#1040</sub>
 - `open` [kctrl: preserve build metadata in default package repository tags](https://github.com/carvel-dev/kapp-controller/pull/1905) <sub>carvel-dev/kapp-controller#1905</sub>
 - `open` [Isolate schema defaults for each array item](https://github.com/carvel-dev/ytt/pull/1039) <sub>carvel-dev/ytt#1039</sub>
 
@@ -450,11 +463,6 @@
 **Django** &nbsp;<sub>1 in review</sub>
 
 - `open` [Fixed #37620 -- Fixed a crash ordering by a relation with conditional Meta.ordering.](https://github.com/django/django/pull/22488) <sub>django/django#22488</sub>
-
-**Chart.js** &nbsp;<sub>2 in review</sub>
-
-- `open` [fix: prevent a finished hover animation from restoring stale point options](https://github.com/chartjs/Chart.js/pull/12662) <sub>chartjs/Chart.js#12662</sub>
-- `open` [fix: keep datasets fading out when another is hidden or shown](https://github.com/chartjs/Chart.js/pull/12660) <sub>chartjs/Chart.js#12660</sub>
 
 **crewAI** &nbsp;<sub>1 in review</sub>
 
@@ -540,9 +548,10 @@
 
 - `open` [Add CSP nonce to the default OAuth2 consent page](https://github.com/spring-projects/spring-security/pull/20014) <sub>spring-projects/spring-security#20014</sub>
 
-**KubeEdge** &nbsp;<sub>1 in review</sub>
+**KubeEdge** &nbsp;<sub>2 in review</sub>
 
 - `open` [keadm: honor --certPath when generating edgecore.yaml](https://github.com/kubeedge/kubeedge/pull/7362) <sub>kubeedge/kubeedge#7362</sub>
+- `open` [Fix the NodeGroup and EdgeApplication example in the node group proposal](https://github.com/kubeedge/kubeedge/pull/7601) <sub>kubeedge/kubeedge#7601</sub>
 
 **Pylint** &nbsp;<sub>1 in review</sub>
 
@@ -623,6 +632,10 @@
 **crate-py** &nbsp;<sub>1 in review</sub>
 
 - `open` [Build and test a CPython 3.14 PyEmscripten wheel](https://github.com/crate-py/rpds/pull/345) <sub>crate-py/rpds#345</sub>
+
+**Jenkins Infra** &nbsp;<sub>1 in review</sub>
+
+- `open` [Handle non-UTF-8 Java sources in the JSR-305 probe](https://github.com/jenkins-infra/plugin-health-scoring/pull/1007) <sub>jenkins-infra/plugin-health-scoring#1007</sub>
 
 </details>
 <!-- OSS:END -->
