@@ -61,13 +61,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="271 pull requests to 99 organisations, 133 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="271 pull requests to 99 organisations, 135 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 271 pull requests</b> (133 merged), grouped by organisation</summary>
+<summary><b>All 271 pull requests</b> (135 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -399,14 +399,14 @@
 - `merged` [fix(idempotency): read expiry from expiry_attr in CachePersistenceLayer](https://github.com/aws-powertools/powertools-lambda-python/pull/8606) <sub>aws-powertools/powertools-lambda-python#8606</sub>
 - `merged` [fix(event_handler): strip the HTTP API stage only when rawPath has it](https://github.com/aws-powertools/powertools-lambda-python/pull/8605) <sub>aws-powertools/powertools-lambda-python#8605</sub>
 
-**Carvel** &nbsp;<sub>1 merged of 6</sub>
+**Carvel** &nbsp;<sub>3 merged of 6</sub>
 
 - `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
+- `merged` [Apply overlays in input order across nested files](https://github.com/carvel-dev/ytt/pull/1040) <sub>carvel-dev/ytt#1040</sub>
+- `merged` [Isolate schema defaults for each array item](https://github.com/carvel-dev/ytt/pull/1039) <sub>carvel-dev/ytt#1039</sub>
 - `open` [Let template.replace() target the caller from a loaded module](https://github.com/carvel-dev/ytt/pull/1037) <sub>carvel-dev/ytt#1037</sub>
 - `open` [Report sync failures in --json output](https://github.com/carvel-dev/vendir/pull/499) <sub>carvel-dev/vendir#499</sub>
-- `open` [Apply overlays in input order across nested files](https://github.com/carvel-dev/ytt/pull/1040) <sub>carvel-dev/ytt#1040</sub>
 - `open` [kctrl: preserve build metadata in default package repository tags](https://github.com/carvel-dev/kapp-controller/pull/1905) <sub>carvel-dev/kapp-controller#1905</sub>
-- `open` [Isolate schema defaults for each array item](https://github.com/carvel-dev/ytt/pull/1039) <sub>carvel-dev/ytt#1039</sub>
 
 **ZNC** &nbsp;<sub>1 merged of 1</sub>
 
