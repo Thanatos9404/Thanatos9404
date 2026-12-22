@@ -484,14 +484,14 @@
 
 - `open` [fix(plugins): name the plugin that fails to load or activate](https://github.com/python-poetry/poetry/pull/11182) <sub>python-poetry/poetry#11182</sub>
 
+**NumPy** &nbsp;<sub>1 in review</sub>
+
+- `closed` [BUG: Use histogram bin edges when rounding can skip a bin](https://github.com/numpy/numpy/pull/33735) <sub>numpy/numpy#33735</sub>
+
 **Hugging Face** &nbsp;<sub>2 in review</sub>
 
 - `open` [Preserve ClassLabel names in streaming Arrow batches](https://github.com/huggingface/datasets/pull/9366) <sub>huggingface/datasets#9366</sub>
 - `open` [Stabilize affixed symbol IDs and alphabet cutoff ties in BPE training](https://github.com/huggingface/tokenizers/pull/2884) <sub>huggingface/tokenizers#2884</sub>
-
-**NumPy** &nbsp;<sub>1 in review</sub>
-
-- `closed` [BUG: Use histogram bin edges when rounding can skip a bin](https://github.com/numpy/numpy/pull/33735) <sub>numpy/numpy#33735</sub>
 
 **Lightning AI** &nbsp;<sub>1 in review</sub>
 
