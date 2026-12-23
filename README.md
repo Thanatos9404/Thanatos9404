@@ -45,10 +45,9 @@
 </p>
 
 <details>
-<summary><b>More projects</b> (9)</summary>
+<summary><b>More projects</b> (8)</summary>
 
 - **[baatboard](https://github.com/Thanatos9404/baatboard)** <sub>new</sub> An offline English and Hindi communication board for two people. Point, spell, listen and correct a misunderstanding. [Live](https://baatboard.vercel.app/)
-- **[Ruko](https://github.com/Thanatos9404/ruko)** <sub>new</sub> A voice check of about a minute that stops a payment scam before the money leaves. Built on Bolna for the Bolna x YC Symphony Buildathon. [Live](https://ruko-symphony.vercel.app)
 - **[Ringback](https://github.com/Thanatos9404/ringback-releases)** A phone call when your coding agent needs you.
 - **[RuleDost](https://ruledost.vercel.app)** Hackathon rules, decoded with receipts.
 - **[StudyTwin](https://github.com/Thanatos9404/StudyTwin)** A tutor that cites your course material.
@@ -61,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="271 pull requests to 99 organisations, 138 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="271 pull requests to 99 organisations, 139 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 271 pull requests</b> (138 merged), grouped by organisation</summary>
+<summary><b>All 271 pull requests</b> (139 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -166,7 +165,7 @@
 - `merged` [fix: align report tables using Unicode character widths](https://github.com/capitalone/datacompy/pull/589) <sub>capitalone/datacompy#589</sub>
 - `merged` [fix: declare UTF-8 consistently in saved HTML reports](https://github.com/capitalone/datacompy/pull/588) <sub>capitalone/datacompy#588</sub>
 
-**Apache** &nbsp;<sub>14 merged of 27</sub>
+**Apache** &nbsp;<sub>15 merged of 27</sub>
 
 - `merged` [Stop re-hashing node source on every execution (OpenTelemetry, caching)](https://github.com/apache/hamilton/pull/1756) <sub>apache/hamilton#1756</sub>
 - `merged` [(Issue 1154)(consumer) Fix bogus values in the processing time metric](https://github.com/apache/pulsar-client-go/pull/1550) <sub>apache/pulsar-client-go#1550</sub>
@@ -182,6 +181,7 @@
 - `merged` [(Python) Match the output path of file-based sinks literally](https://github.com/apache/beam/pull/41569) <sub>apache/beam#41569</sub>
 - `merged` [Don't keep workspace mtimes in the files of an artifact](https://github.com/apache/buildstream/pull/2229) <sub>apache/buildstream#2229</sub>
 - `merged` [(Python) Support fractional delays in AfterProcessingTime](https://github.com/apache/beam/pull/41575) <sub>apache/beam#41575</sub>
+- `merged` [fix(pydevlake): retry rate-limited requests without repeating pagination](https://github.com/apache/devlake/pull/9543) <sub>apache/devlake#9543</sub>
 - `open` [fix(timeline): apply progress and emphasis label formatter](https://github.com/apache/echarts/pull/21795) <sub>apache/echarts#21795</sub>
 - `open` [(Python) Build nested rows for struct values in pyarrow batch converters](https://github.com/apache/beam/pull/41201) <sub>apache/beam#41201</sub>
 - `open` [(Python) Respect without_defaults in Top.Of with the global window](https://github.com/apache/beam/pull/41570) <sub>apache/beam#41570</sub>
@@ -193,7 +193,6 @@
 - `open` [Resolve variables in element overrides included from a subproject](https://github.com/apache/buildstream/pull/2241) <sub>apache/buildstream#2241</sub>
 - `open` [Preserve the full expression when expanding deep variable references](https://github.com/apache/buildstream/pull/2240) <sub>apache/buildstream#2240</sub>
 - `open` [Report missing junction workspaces and allow closing them when project loading fails](https://github.com/apache/buildstream/pull/2238) <sub>apache/buildstream#2238</sub>
-- `open` [fix(pydevlake): retry rate-limited requests without repeating pagination](https://github.com/apache/devlake/pull/9543) <sub>apache/devlake#9543</sub>
 - `open` [Allow workspace subdirectories in the user configuration](https://github.com/apache/buildstream/pull/2245) <sub>apache/buildstream#2245</sub>
 
 **OpenTelemetry** &nbsp;<sub>2 merged of 4</sub>
