@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="271 pull requests to 99 organisations, 139 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="289 pull requests to 105 organisations, 139 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 271 pull requests</b> (139 merged), grouped by organisation</summary>
+<summary><b>All 289 pull requests</b> (139 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -165,7 +165,7 @@
 - `merged` [fix: align report tables using Unicode character widths](https://github.com/capitalone/datacompy/pull/589) <sub>capitalone/datacompy#589</sub>
 - `merged` [fix: declare UTF-8 consistently in saved HTML reports](https://github.com/capitalone/datacompy/pull/588) <sub>capitalone/datacompy#588</sub>
 
-**Apache** &nbsp;<sub>15 merged of 27</sub>
+**Apache** &nbsp;<sub>15 merged of 31</sub>
 
 - `merged` [Stop re-hashing node source on every execution (OpenTelemetry, caching)](https://github.com/apache/hamilton/pull/1756) <sub>apache/hamilton#1756</sub>
 - `merged` [(Issue 1154)(consumer) Fix bogus values in the processing time metric](https://github.com/apache/pulsar-client-go/pull/1550) <sub>apache/pulsar-client-go#1550</sub>
@@ -194,15 +194,20 @@
 - `open` [Preserve the full expression when expanding deep variable references](https://github.com/apache/buildstream/pull/2240) <sub>apache/buildstream#2240</sub>
 - `open` [Report missing junction workspaces and allow closing them when project loading fails](https://github.com/apache/buildstream/pull/2238) <sub>apache/buildstream#2238</sub>
 - `open` [Allow workspace subdirectories in the user configuration](https://github.com/apache/buildstream/pull/2245) <sub>apache/buildstream#2245</sub>
+- `open` [fix(pydevlake): bound waits when retrying rate-limited requests](https://github.com/apache/devlake/pull/9571) <sub>apache/devlake#9571</sub>
+- `open` [fix(redmine): stop pagination when an empty page cannot advance the offset](https://github.com/apache/devlake/pull/9570) <sub>apache/devlake#9570</sub>
+- `open` [Avoid weak cache hits in strict mode when a dependency has no ref](https://github.com/apache/buildstream/pull/2247) <sub>apache/buildstream#2247</sub>
+- `open` [fix(azuredevops): collect pull requests beyond the first page in Python](https://github.com/apache/devlake/pull/9568) <sub>apache/devlake#9568</sub>
 
-**OpenTelemetry** &nbsp;<sub>2 merged of 4</sub>
+**OpenTelemetry** &nbsp;<sub>2 merged of 5</sub>
 
 - `merged` [fix(dspy): record agent finish reasons for ReAct and ReActV2](https://github.com/open-telemetry/opentelemetry-python-genai/pull/885) <sub>open-telemetry/opentelemetry-python-genai#885</sub>
 - `merged` [fix(langchain): record dict-form assistant messages on workflow and agent spans](https://github.com/open-telemetry/opentelemetry-python-genai/pull/881) <sub>open-telemetry/opentelemetry-python-genai#881</sub>
 - `open` [fix(langchain): preserve message iterators in workflow and agent callbacks](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1334) <sub>open-telemetry/opentelemetry-python-genai#1334</sub>
 - `open` [fix(langchain): finish chat spans for messages with explicit roles](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1333) <sub>open-telemetry/opentelemetry-python-genai#1333</sub>
+- `open` [Preserve OpenAI chat finish reasons on chunks with a null delta](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1379) <sub>open-telemetry/opentelemetry-python-genai#1379</sub>
 
-**Jupyter** &nbsp;<sub>3 merged of 11</sub>
+**Jupyter** &nbsp;<sub>3 merged of 12</sub>
 
 - `merged` [Use UTF-8 for text file I/O](https://github.com/jupyter-server/jupyverse/pull/671) <sub>jupyter-server/jupyverse#671</sub>
 - `merged` [Fix /api/me permissions in fps-auth-jupyterhub](https://github.com/jupyter-server/jupyverse/pull/670) <sub>jupyter-server/jupyverse#670</sub>
@@ -215,8 +220,9 @@
 - `open` [Restore the JupyterLab 3 migration tests](https://github.com/jupyterlab/hatch-jupyter-builder/pull/155) <sub>jupyterlab/hatch-jupyter-builder#155</sub>
 - `open` [Support extra JupyterLab extension directories](https://github.com/jupyter-server/jupyverse/pull/696) <sub>jupyter-server/jupyverse#696</sub>
 - `open` [Skip pre-commit hook installation when .git/hooks is unavailable](https://github.com/jupyterlab/hatch-jupyter-builder/pull/154) <sub>jupyterlab/hatch-jupyter-builder#154</sub>
+- `open` [Preserve binary files on single and chunked JupyterLab uploads](https://github.com/jupyter-server/jupyverse/pull/700) <sub>jupyter-server/jupyverse#700</sub>
 
-**Prometheus** &nbsp;<sub>1 merged of 7</sub>
+**Prometheus** &nbsp;<sub>1 merged of 8</sub>
 
 - `merged` [web: log HTTP server errors through the provided slog logger](https://github.com/prometheus/exporter-toolkit/pull/461) <sub>prometheus/exporter-toolkit#461</sub>
 - `open` [Accept label keyword arguments in remove()](https://github.com/prometheus/client_python/pull/1227) <sub>prometheus/client_python#1227</sub>
@@ -225,6 +231,7 @@
 - `open` [Keep all OpenMetrics samples when the timestamp changes](https://github.com/prometheus/client_python/pull/1307) <sub>prometheus/client_python#1307</sub>
 - `open` [promtool: preserve explicit Unix epoch timestamps when pushing metrics](https://github.com/prometheus/prometheus/pull/20944) <sub>prometheus/prometheus#20944</sub>
 - `open` [bootstrap: return build info registration errors instead of panicking](https://github.com/prometheus/exporter-toolkit/pull/505) <sub>prometheus/exporter-toolkit#505</sub>
+- `open` [expfmt: keep distinct OpenMetrics timestamps for summaries and histograms](https://github.com/prometheus/common/pull/1085) <sub>prometheus/common#1085</sub>
 
 **Pydantic** &nbsp;<sub>2 merged of 3</sub>
 
@@ -380,14 +387,14 @@
 - `merged` [fix(middleware): skip the blocking close at interpreter shutdown](https://github.com/EvoScientist/EvoScientist/pull/674) <sub>EvoScientist/EvoScientist#674</sub>
 - `merged` [fix(hitl): answer invalid tool calls in server state on a parked close](https://github.com/EvoScientist/EvoScientist/pull/687) <sub>EvoScientist/EvoScientist#687</sub>
 
+**Future AGI** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
+
 **Coraza** &nbsp;<sub>1 merged of 2</sub>
 
 - `merged` [fix(seclang): use slash paths for fs.FS include roots on Windows](https://github.com/corazawaf/coraza/pull/1784) <sub>corazawaf/coraza#1784</sub>
 - `open` [fix(operators): accept absolute Windows paths in @pmFromFile and @ipMatchFromFile](https://github.com/corazawaf/coraza/pull/1802) <sub>corazawaf/coraza#1802</sub>
-
-**Future AGI** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
 
 **Coverage.py** &nbsp;<sub>1 merged of 1</sub>
 
@@ -411,11 +418,13 @@
 
 - `merged` [web: send a nonce-based Content-Security-Policy](https://github.com/znc/znc/pull/2066) <sub>znc/znc#2066</sub>
 
-**Dapr** &nbsp;<sub>1 merged of 3</sub>
+**Dapr** &nbsp;<sub>1 merged of 5</sub>
 
 - `merged` [fix(bindings/localstorage): keep file operations inside rootPath with os.Root](https://github.com/dapr/components-contrib/pull/4676) <sub>dapr/components-contrib#4676</sub>
 - `open` [fix(pubsub): preserve fractional seconds in CloudEvent expiration](https://github.com/dapr/components-contrib/pull/4857) <sub>dapr/components-contrib#4857</sub>
 - `open` [Clarify fractional seconds in pub/sub message expiration](https://github.com/dapr/docs/pull/5549) <sub>dapr/docs#5549</sub>
+- `open` [Add opt-in cleanup of expired Oracle state rows](https://github.com/dapr/components-contrib/pull/4865) <sub>dapr/components-contrib#4865</sub>
+- `open` [Document optional cleanup of expired Oracle state](https://github.com/dapr/docs/pull/5563) <sub>dapr/docs#5563</sub>
 
 **Bikeshed** &nbsp;<sub>1 merged of 1</sub>
 
@@ -451,6 +460,12 @@
 
 - `open` [go/ast: keep trailing comments inside their enclosing declaration](https://github.com/golang/go/pull/84138) <sub>golang/go#84138</sub>
 
+**shadcn-ui** &nbsp;<sub>3 in review</sub>
+
+- `open` [fix(registry): respect explicit direction in stacked RTL variants](https://github.com/shadcn-ui/ui/pull/13339) <sub>shadcn-ui/ui#13339</sub>
+- `open` [fix(registry): preserve CSS layer order statements when adding styles](https://github.com/shadcn-ui/ui/pull/13337) <sub>shadcn-ui/ui#13337</sub>
+- `open` [fix(registry): prefix Tailwind utilities across tabs and line breaks](https://github.com/shadcn-ui/ui/pull/13332) <sub>shadcn-ui/ui#13332</sub>
+
 **LocalSend** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix(windows): preserve portable settings when extracting a ZIP update](https://github.com/localsend/localsend/pull/3899) <sub>localsend/localsend#3899</sub>
@@ -463,9 +478,18 @@
 
 - `open` [Fixed #37620 -- Fixed a crash ordering by a relation with conditional Meta.ordering.](https://github.com/django/django/pull/22488) <sub>django/django#22488</sub>
 
+**Hoppscotch** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix(common): include every selected file in HAR imports](https://github.com/hoppscotch/hoppscotch/pull/6946) <sub>hoppscotch/hoppscotch#6946</sub>
+
 **crewAI** &nbsp;<sub>1 in review</sub>
 
 - `closed` [fix(tools): serialize function tool callables as dotted paths](https://github.com/crewAIInc/crewAI/pull/8104) <sub>crewAIInc/crewAI#8104</sub>
+
+**Juspay Technologies** &nbsp;<sub>2 in review</sub>
+
+- `open` [fix(sdk): preserve Python connector failures in parallel smoke tests](https://github.com/juspay/hyperswitch-prism/pull/3125) <sub>juspay/hyperswitch-prism#3125</sub>
+- `open` [fix(migrations): detect NOT NULL columns added without a default](https://github.com/juspay/hyperswitch/pull/15870) <sub>juspay/hyperswitch#15870</sub>
 
 **mitmproxy** &nbsp;<sub>1 in review</sub>
 
@@ -552,6 +576,10 @@
 - `open` [keadm: honor --certPath when generating edgecore.yaml](https://github.com/kubeedge/kubeedge/pull/7362) <sub>kubeedge/kubeedge#7362</sub>
 - `open` [Fix the NodeGroup and EdgeApplication example in the node group proposal](https://github.com/kubeedge/kubeedge/pull/7601) <sub>kubeedge/kubeedge#7601</sub>
 
+**OpenCost** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix(core): weight preemptible share before merging node discounts](https://github.com/opencost/opencost/pull/4531) <sub>opencost/opencost#4531</sub>
+
 **Pylint** &nbsp;<sub>1 in review</sub>
 
 - `open` [Emit `assigning-non-slot` for `@dataclass(slots=True)` classes](https://github.com/pylint-dev/pylint/pull/11773) <sub>pylint-dev/pylint#11773</sub>
@@ -563,6 +591,10 @@
 **The Sleuth Kit** &nbsp;<sub>1 in review</sub>
 
 - `open` [Fix UBSAN undefined-shift in ntfs_make_data_run (GH #1857)](https://github.com/sleuthkit/sleuthkit/pull/3576) <sub>sleuthkit/sleuthkit#3576</sub>
+
+**The Rust Programming Language** &nbsp;<sub>1 in review</sub>
+
+- `open` [Warn about standalone links and split descriptions in community updates](https://github.com/rust-lang/this-week-in-rust/pull/9235) <sub>rust-lang/this-week-in-rust#9235</sub>
 
 **RDFLib** &nbsp;<sub>1 in review</sub>
 
@@ -623,6 +655,10 @@
 **PySAL** &nbsp;<sub>1 in review</sub>
 
 - `closed` [fix: raise NotImplementedError for asymmetric weights in join counts](https://github.com/pysal/esda/pull/527) <sub>pysal/esda#527</sub>
+
+**Shiva** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix: prevent video duplication from overrunning the timeline](https://github.com/ShivaBhattacharjee/Tokokino/pull/89) <sub>ShivaBhattacharjee/Tokokino#89</sub>
 
 **deepset** &nbsp;<sub>1 in review</sub>
 
