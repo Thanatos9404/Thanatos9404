@@ -18,7 +18,7 @@
 
 ## LLMSlim
 
-<a href="https://www.llmslim.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llmslim-dark.svg"><img alt="LLMSlim v0.12.0: The context layer for production AI agents. 212× lower cost than Mem0 (LongMemEval); 42× lower cost, same accuracy (vs full history); 3× fewer tokens, same score (LongBench v1); +21 points over LLMLingua-2 (NaturalQuestions). Backed by OpenAI, Claude, MongoDB, Sarvam, Zoho, Auth0, Zendesk, Mixpanel, Sentry, Descope, Pulumi, Honeycomb, Exa, Neo4j, Cartesia, Nebius, Notion, Snyk, Gitar, Composio, Future AGI, Reducto, Blacksmith, Neon." src="assets/llmslim-light.svg" width="100%"></picture></a>
+<a href="https://www.llmslim.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llmslim-dark.svg"><img alt="LLMSlim v1.0.0: The context layer for production AI agents. 212× lower cost than Mem0 (LongMemEval); 42× lower cost, same accuracy (vs full history); 3× fewer tokens, same score (LongBench v1); +21 points over LLMLingua-2 (NaturalQuestions). Backed by OpenAI, Claude, MongoDB, Sarvam, Zoho, Auth0, Zendesk, Mixpanel, Sentry, Descope, Pulumi, Honeycomb, Exa, Neo4j, Cartesia, Nebius, Notion, Snyk, Gitar, Composio, Future AGI, Reducto, Blacksmith, Neon." src="assets/llmslim-light.svg" width="100%"></picture></a>
 
 <p align="center">
   <a href="https://www.llmslim.app">Website</a> &nbsp;·&nbsp; <a href="https://www.llmslim.app/docs/getting-started">Docs</a> &nbsp;·&nbsp; <a href="https://www.llmslim.app/benchmarks">Benchmarks</a> &nbsp;·&nbsp; <a href="https://pypi.org/project/llmslim/">PyPI</a> &nbsp;·&nbsp; <a href="https://github.com/Thanatos9404/llmslim">Source</a>
@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="289 pull requests to 105 organisations, 139 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="297 pull requests to 106 organisations, 140 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 289 pull requests</b> (139 merged), grouped by organisation</summary>
+<summary><b>All 297 pull requests</b> (140 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -114,7 +114,7 @@
 - `open` [(unplugin) Rename Vite chunks that link to the StyleX CSS when it changes](https://github.com/meta/stylex/pull/1962) <sub>meta/stylex#1962</sub>
 - `open` [(lexical-react)(lexical-playground) Bug Fix: Keep the arrow key highlight when a typeahead menu scrolls under the mouse](https://github.com/meta/lexical/pull/9391) <sub>meta/lexical#9391</sub>
 
-**AWS** &nbsp;<sub>16 merged of 21</sub>
+**AWS** &nbsp;<sub>17 merged of 21</sub>
 
 - `merged` [refactor(395): remove the remaining dead confusion-matrix paths](https://github.com/awslabs/stickler/pull/398) <sub>awslabs/stickler#398</sub>
 - `merged` [fix(core): reject checkpoints at virtual child ids](https://github.com/aws/aws-durable-execution-sdk-python/pull/778) <sub>aws/aws-durable-execution-sdk-python#778</sub>
@@ -132,8 +132,8 @@
 - `merged` [fix(E3671): Set gp3 Iops limits per resource type](https://github.com/aws-cloudformation/cfn-lint/pull/4866) <sub>aws-cloudformation/cfn-lint#4866</sub>
 - `merged` [fix(E3695): Allow redis EngineVersion 6.x on CacheCluster](https://github.com/aws-cloudformation/cfn-lint/pull/4906) <sub>aws-cloudformation/cfn-lint#4906</sub>
 - `merged` [fix(E3615): Allow a CloudWatch alarm Period of 20](https://github.com/aws-cloudformation/cfn-lint/pull/4905) <sub>aws-cloudformation/cfn-lint#4905</sub>
+- `merged` [feat: allow Enum and Literal labels in required_match](https://github.com/awslabs/stickler/pull/763) <sub>awslabs/stickler#763</sub>
 - `open` [Torch: allow `enable_checkpointing=False` in trainer_kwargs](https://github.com/awslabs/gluonts/pull/3359) <sub>awslabs/gluonts#3359</sub>
-- `open` [feat: allow Enum and Literal labels in required_match](https://github.com/awslabs/stickler/pull/763) <sub>awslabs/stickler#763</sub>
 - `open` [Accept fractional vCPU values in Fargate task definitions](https://github.com/aws-cloudformation/cfn-lint/pull/5228) <sub>aws-cloudformation/cfn-lint#5228</sub>
 - `closed` [fix(serve): let ModelBuilder.register() omit content and response types](https://github.com/aws/sagemaker-python-sdk/pull/6486) <sub>aws/sagemaker-python-sdk#6486</sub>
 - `closed` [fix(340): read and check Stickler extensions inside $defs](https://github.com/awslabs/stickler/pull/402) <sub>awslabs/stickler#402</sub>
@@ -199,15 +199,17 @@
 - `open` [Avoid weak cache hits in strict mode when a dependency has no ref](https://github.com/apache/buildstream/pull/2247) <sub>apache/buildstream#2247</sub>
 - `open` [fix(azuredevops): collect pull requests beyond the first page in Python](https://github.com/apache/devlake/pull/9568) <sub>apache/devlake#9568</sub>
 
-**OpenTelemetry** &nbsp;<sub>2 merged of 5</sub>
+**OpenTelemetry** &nbsp;<sub>2 merged of 7</sub>
 
 - `merged` [fix(dspy): record agent finish reasons for ReAct and ReActV2](https://github.com/open-telemetry/opentelemetry-python-genai/pull/885) <sub>open-telemetry/opentelemetry-python-genai#885</sub>
 - `merged` [fix(langchain): record dict-form assistant messages on workflow and agent spans](https://github.com/open-telemetry/opentelemetry-python-genai/pull/881) <sub>open-telemetry/opentelemetry-python-genai#881</sub>
 - `open` [fix(langchain): preserve message iterators in workflow and agent callbacks](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1334) <sub>open-telemetry/opentelemetry-python-genai#1334</sub>
 - `open` [fix(langchain): finish chat spans for messages with explicit roles](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1333) <sub>open-telemetry/opentelemetry-python-genai#1333</sub>
+- `open` [fix(bedrock): sum token usage from agent trace events](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1387) <sub>open-telemetry/opentelemetry-python-genai#1387</sub>
+- `open` [Enable strict Pyright checks for the shared GenAI test utilities](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1386) <sub>open-telemetry/opentelemetry-python-genai#1386</sub>
 - `open` [Preserve OpenAI chat finish reasons on chunks with a null delta](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1379) <sub>open-telemetry/opentelemetry-python-genai#1379</sub>
 
-**Jupyter** &nbsp;<sub>3 merged of 12</sub>
+**Jupyter** &nbsp;<sub>3 merged of 15</sub>
 
 - `merged` [Use UTF-8 for text file I/O](https://github.com/jupyter-server/jupyverse/pull/671) <sub>jupyter-server/jupyverse#671</sub>
 - `merged` [Fix /api/me permissions in fps-auth-jupyterhub](https://github.com/jupyter-server/jupyverse/pull/670) <sub>jupyter-server/jupyverse#670</sub>
@@ -220,6 +222,9 @@
 - `open` [Restore the JupyterLab 3 migration tests](https://github.com/jupyterlab/hatch-jupyter-builder/pull/155) <sub>jupyterlab/hatch-jupyter-builder#155</sub>
 - `open` [Support extra JupyterLab extension directories](https://github.com/jupyter-server/jupyverse/pull/696) <sub>jupyter-server/jupyverse#696</sub>
 - `open` [Skip pre-commit hook installation when .git/hooks is unavailable](https://github.com/jupyterlab/hatch-jupyter-builder/pull/154) <sub>jupyterlab/hatch-jupyter-builder#154</sub>
+- `open` [Respect force = false when passing build arguments to npm_builder](https://github.com/jupyterlab/hatch-jupyter-builder/pull/156) <sub>jupyterlab/hatch-jupyter-builder#156</sub>
+- `open` [Restore the original file when a buffered save fails](https://github.com/jupyter-server/jupyter_server/pull/1793) <sub>jupyter-server/jupyter_server#1793</sub>
+- `open` [Keep checkpoints for same-named files in separate directories](https://github.com/jupyter-server/jupyverse/pull/701) <sub>jupyter-server/jupyverse#701</sub>
 - `open` [Preserve binary files on single and chunked JupyterLab uploads](https://github.com/jupyter-server/jupyverse/pull/700) <sub>jupyter-server/jupyverse#700</sub>
 
 **Prometheus** &nbsp;<sub>1 merged of 8</sub>
@@ -256,7 +261,7 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>4 merged of 7</sub>
+**Pyodide** &nbsp;<sub>4 merged of 8</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
@@ -265,6 +270,7 @@
 - `open` [Document how to set a resolver factory on Client subclasses for Python 3.14](https://github.com/pyodide/micropip/pull/336) <sub>pyodide/micropip#336</sub>
 - `open` [Preserve bytecode-only modules when compiling a wheel twice](https://github.com/pyodide/pyodide-build/pull/460) <sub>pyodide/pyodide-build#460</sub>
 - `open` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
+- `open` [Preserve import names for wheels sharing a namespace in micropip.freeze()](https://github.com/pyodide/micropip/pull/339) <sub>pyodide/micropip#339</sub>
 
 **Containers** &nbsp;<sub>1 merged of 3</sub>
 
@@ -542,6 +548,10 @@
 
 - `open` [fix(macros): define \arraystretch so \renewcommand works](https://github.com/KaTeX/KaTeX/pull/4320) <sub>KaTeX/KaTeX#4320</sub>
 
+**Redis** &nbsp;<sub>1 in review</sub>
+
+- `open` [fix: preserve binary channel names when resubscribing after reconnect](https://github.com/redis/ioredis/pull/2386) <sub>redis/ioredis#2386</sub>
+
 **NLTK** &nbsp;<sub>2 in review</sub>
 
 - `closed` [Take the default answer at the downloader's retry prompt when stdin is closed](https://github.com/nltk/nltk/pull/3965) <sub>nltk/nltk#3965</sub>
@@ -576,8 +586,9 @@
 - `open` [keadm: honor --certPath when generating edgecore.yaml](https://github.com/kubeedge/kubeedge/pull/7362) <sub>kubeedge/kubeedge#7362</sub>
 - `open` [Fix the NodeGroup and EdgeApplication example in the node group proposal](https://github.com/kubeedge/kubeedge/pull/7601) <sub>kubeedge/kubeedge#7601</sub>
 
-**OpenCost** &nbsp;<sub>1 in review</sub>
+**OpenCost** &nbsp;<sub>2 in review</sub>
 
+- `open` [fix(core): isolate GPU measurements in cloned allocations](https://github.com/opencost/opencost/pull/4540) <sub>opencost/opencost#4540</sub>
 - `open` [fix(core): weight preemptible share before merging node discounts](https://github.com/opencost/opencost/pull/4531) <sub>opencost/opencost#4531</sub>
 
 **Pylint** &nbsp;<sub>1 in review</sub>
@@ -666,7 +677,7 @@
 
 **crate-py** &nbsp;<sub>1 in review</sub>
 
-- `open` [Build and test a CPython 3.14 PyEmscripten wheel](https://github.com/crate-py/rpds/pull/345) <sub>crate-py/rpds#345</sub>
+- `closed` [Build and test a CPython 3.14 PyEmscripten wheel](https://github.com/crate-py/rpds/pull/345) <sub>crate-py/rpds#345</sub>
 
 **Jenkins Infra** &nbsp;<sub>1 in review</sub>
 
