@@ -60,13 +60,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="297 pull requests to 106 organisations, 140 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="301 pull requests to 106 organisations, 140 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 297 pull requests</b> (140 merged), grouped by organisation</summary>
+<summary><b>All 301 pull requests</b> (140 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -209,7 +209,7 @@
 - `open` [Enable strict Pyright checks for the shared GenAI test utilities](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1386) <sub>open-telemetry/opentelemetry-python-genai#1386</sub>
 - `open` [Preserve OpenAI chat finish reasons on chunks with a null delta](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1379) <sub>open-telemetry/opentelemetry-python-genai#1379</sub>
 
-**Jupyter** &nbsp;<sub>3 merged of 15</sub>
+**Jupyter** &nbsp;<sub>3 merged of 16</sub>
 
 - `merged` [Use UTF-8 for text file I/O](https://github.com/jupyter-server/jupyverse/pull/671) <sub>jupyter-server/jupyverse#671</sub>
 - `merged` [Fix /api/me permissions in fps-auth-jupyterhub](https://github.com/jupyter-server/jupyverse/pull/670) <sub>jupyter-server/jupyverse#670</sub>
@@ -222,12 +222,13 @@
 - `open` [Restore the JupyterLab 3 migration tests](https://github.com/jupyterlab/hatch-jupyter-builder/pull/155) <sub>jupyterlab/hatch-jupyter-builder#155</sub>
 - `open` [Support extra JupyterLab extension directories](https://github.com/jupyter-server/jupyverse/pull/696) <sub>jupyter-server/jupyverse#696</sub>
 - `open` [Skip pre-commit hook installation when .git/hooks is unavailable](https://github.com/jupyterlab/hatch-jupyter-builder/pull/154) <sub>jupyterlab/hatch-jupyter-builder#154</sub>
+- `open` [Cancel queued collaboration room cleanup when a client reconnects](https://github.com/jupyter-server/jupyverse/pull/702) <sub>jupyter-server/jupyverse#702</sub>
 - `open` [Respect force = false when passing build arguments to npm_builder](https://github.com/jupyterlab/hatch-jupyter-builder/pull/156) <sub>jupyterlab/hatch-jupyter-builder#156</sub>
 - `open` [Restore the original file when a buffered save fails](https://github.com/jupyter-server/jupyter_server/pull/1793) <sub>jupyter-server/jupyter_server#1793</sub>
 - `open` [Keep checkpoints for same-named files in separate directories](https://github.com/jupyter-server/jupyverse/pull/701) <sub>jupyter-server/jupyverse#701</sub>
 - `open` [Preserve binary files on single and chunked JupyterLab uploads](https://github.com/jupyter-server/jupyverse/pull/700) <sub>jupyter-server/jupyverse#700</sub>
 
-**Prometheus** &nbsp;<sub>1 merged of 8</sub>
+**Prometheus** &nbsp;<sub>1 merged of 9</sub>
 
 - `merged` [web: log HTTP server errors through the provided slog logger](https://github.com/prometheus/exporter-toolkit/pull/461) <sub>prometheus/exporter-toolkit#461</sub>
 - `open` [Accept label keyword arguments in remove()](https://github.com/prometheus/client_python/pull/1227) <sub>prometheus/client_python#1227</sub>
@@ -236,6 +237,7 @@
 - `open` [Keep all OpenMetrics samples when the timestamp changes](https://github.com/prometheus/client_python/pull/1307) <sub>prometheus/client_python#1307</sub>
 - `open` [promtool: preserve explicit Unix epoch timestamps when pushing metrics](https://github.com/prometheus/prometheus/pull/20944) <sub>prometheus/prometheus#20944</sub>
 - `open` [bootstrap: return build info registration errors instead of panicking](https://github.com/prometheus/exporter-toolkit/pull/505) <sub>prometheus/exporter-toolkit#505</sub>
+- `open` [expfmt: preserve creation and exemplar timestamps in OpenMetrics 1.0](https://github.com/prometheus/common/pull/1086) <sub>prometheus/common#1086</sub>
 - `open` [expfmt: keep distinct OpenMetrics timestamps for summaries and histograms](https://github.com/prometheus/common/pull/1085) <sub>prometheus/common#1085</sub>
 
 **Pydantic** &nbsp;<sub>2 merged of 3</sub>
@@ -261,7 +263,7 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>4 merged of 8</sub>
+**Pyodide** &nbsp;<sub>4 merged of 9</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
@@ -270,6 +272,7 @@
 - `open` [Document how to set a resolver factory on Client subclasses for Python 3.14](https://github.com/pyodide/micropip/pull/336) <sub>pyodide/micropip#336</sub>
 - `open` [Preserve bytecode-only modules when compiling a wheel twice](https://github.com/pyodide/pyodide-build/pull/460) <sub>pyodide/pyodide-build#460</sub>
 - `open` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
+- `open` [Honor absolute wheel URLs in lock files on Node.js](https://github.com/pyodide/pyodide/pull/6691) <sub>pyodide/pyodide#6691</sub>
 - `open` [Preserve import names for wheels sharing a namespace in micropip.freeze()](https://github.com/pyodide/micropip/pull/339) <sub>pyodide/micropip#339</sub>
 
 **Containers** &nbsp;<sub>1 merged of 3</sub>
@@ -411,7 +414,7 @@
 - `merged` [fix(idempotency): read expiry from expiry_attr in CachePersistenceLayer](https://github.com/aws-powertools/powertools-lambda-python/pull/8606) <sub>aws-powertools/powertools-lambda-python#8606</sub>
 - `merged` [fix(event_handler): strip the HTTP API stage only when rawPath has it](https://github.com/aws-powertools/powertools-lambda-python/pull/8605) <sub>aws-powertools/powertools-lambda-python#8605</sub>
 
-**Carvel** &nbsp;<sub>3 merged of 6</sub>
+**Carvel** &nbsp;<sub>3 merged of 7</sub>
 
 - `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
 - `merged` [Apply overlays in input order across nested files](https://github.com/carvel-dev/ytt/pull/1040) <sub>carvel-dev/ytt#1040</sub>
@@ -419,6 +422,7 @@
 - `open` [Let template.replace() target the caller from a loaded module](https://github.com/carvel-dev/ytt/pull/1037) <sub>carvel-dev/ytt#1037</sub>
 - `open` [Report sync failures in --json output](https://github.com/carvel-dev/vendir/pull/499) <sub>carvel-dev/vendir#499</sub>
 - `open` [kctrl: preserve build metadata in default package repository tags](https://github.com/carvel-dev/kapp-controller/pull/1905) <sub>carvel-dev/kapp-controller#1905</sub>
+- `open` [Report the replacing document's location in data values errors](https://github.com/carvel-dev/ytt/pull/1044) <sub>carvel-dev/ytt#1044</sub>
 
 **ZNC** &nbsp;<sub>1 merged of 1</sub>
 
