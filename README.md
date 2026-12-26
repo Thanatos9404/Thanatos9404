@@ -45,8 +45,9 @@
 </p>
 
 <details>
-<summary><b>More projects</b> (8)</summary>
+<summary><b>More projects</b> (9)</summary>
 
+- **[tolu](https://github.com/Thanatos9404/tolu)** <sub>new</sub> Tolu finds the cheapest mix of grocery packs, then checks your shop bill.
 - **[baatboard](https://github.com/Thanatos9404/baatboard)** <sub>new</sub> An offline English and Hindi communication board for two people. Point, spell, listen and correct a misunderstanding. [Live](https://baatboard.vercel.app/)
 - **[Ringback](https://github.com/Thanatos9404/ringback-releases)** A phone call when your coding agent needs you.
 - **[RuleDost](https://ruledost.vercel.app)** Hackathon rules, decoded with receipts.
@@ -385,6 +386,10 @@
 - `merged` [fix(OSPS-QA-06.01): ignore skipped and neutral check runs](https://github.com/ossf/pvtr-github-repo-scanner/pull/514) <sub>ossf/pvtr-github-repo-scanner#514</sub>
 - `open` [:seedling: Use os.Root to extract and read remote repository archives](https://github.com/ossf/scorecard/pull/5353) <sub>ossf/scorecard#5353</sub>
 
+**Future AGI** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
+
 **EvoScientist** &nbsp;<sub>8 merged of 8</sub>
 
 - `merged` [fix(cli): give read_file a path it accepts for Windows @file mentions](https://github.com/EvoScientist/EvoScientist/pull/649) <sub>EvoScientist/EvoScientist#649</sub>
@@ -395,10 +400,6 @@
 - `merged` [fix: hold the server start lock in EvoSci deploy and the WebUI launcher](https://github.com/EvoScientist/EvoScientist/pull/661) <sub>EvoScientist/EvoScientist#661</sub>
 - `merged` [fix(middleware): skip the blocking close at interpreter shutdown](https://github.com/EvoScientist/EvoScientist/pull/674) <sub>EvoScientist/EvoScientist#674</sub>
 - `merged` [fix(hitl): answer invalid tool calls in server state on a parked close](https://github.com/EvoScientist/EvoScientist/pull/687) <sub>EvoScientist/EvoScientist#687</sub>
-
-**Future AGI** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
 
 **Coraza** &nbsp;<sub>1 merged of 2</sub>
 
