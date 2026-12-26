@@ -61,13 +61,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="301 pull requests to 106 organisations, 140 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="303 pull requests to 106 organisations, 140 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 301 pull requests</b> (140 merged), grouped by organisation</summary>
+<summary><b>All 303 pull requests</b> (140 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -264,7 +264,7 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>4 merged of 9</sub>
+**Pyodide** &nbsp;<sub>4 merged of 10</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
@@ -275,6 +275,7 @@
 - `open` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
 - `open` [Honor absolute wheel URLs in lock files on Node.js](https://github.com/pyodide/pyodide/pull/6691) <sub>pyodide/pyodide#6691</sub>
 - `open` [Preserve import names for wheels sharing a namespace in micropip.freeze()](https://github.com/pyodide/micropip/pull/339) <sub>pyodide/micropip#339</sub>
+- `open` [Keep one version per package when resolving direct wheel URLs](https://github.com/pyodide/micropip/pull/340) <sub>pyodide/micropip#340</sub>
 
 **Containers** &nbsp;<sub>1 merged of 3</sub>
 
@@ -591,10 +592,11 @@
 - `open` [keadm: honor --certPath when generating edgecore.yaml](https://github.com/kubeedge/kubeedge/pull/7362) <sub>kubeedge/kubeedge#7362</sub>
 - `open` [Fix the NodeGroup and EdgeApplication example in the node group proposal](https://github.com/kubeedge/kubeedge/pull/7601) <sub>kubeedge/kubeedge#7601</sub>
 
-**OpenCost** &nbsp;<sub>2 in review</sub>
+**OpenCost** &nbsp;<sub>3 in review</sub>
 
 - `open` [fix(core): isolate GPU measurements in cloned allocations](https://github.com/opencost/opencost/pull/4540) <sub>opencost/opencost#4540</sub>
 - `open` [fix(core): weight preemptible share before merging node discounts](https://github.com/opencost/opencost/pull/4531) <sub>opencost/opencost#4531</sub>
+- `open` [fix(costmodel): match GPU metrics to the correct pod UID](https://github.com/opencost/opencost/pull/4555) <sub>opencost/opencost#4555</sub>
 
 **Pylint** &nbsp;<sub>1 in review</sub>
 
