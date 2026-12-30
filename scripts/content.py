@@ -86,6 +86,7 @@ PROJECTS = [
 MORE = [
     ("Tolu", "https://github.com/Thanatos9404/tolu", "the cheapest mix of grocery packs, then a check of the shop bill"),
     ("BaatBoard", "https://baatboard.vercel.app", "an offline English and Hindi communication board for two people"),
+    ("Spanda", "https://ameyor.in/work/spanda", "a vocal practice app for Hindustani singers, built for a client"),
     ("Ringback", "https://github.com/Thanatos9404/ringback-releases", "a phone call when your coding agent needs you"),
     ("RuleDost", "https://ruledost.vercel.app", "hackathon rules, decoded with receipts"),
     ("StudyTwin", "https://github.com/Thanatos9404/StudyTwin", "a tutor that cites your course material"),
@@ -100,7 +101,9 @@ RECOGNITION = [
     ("mybharat", "Rajasthan Rank 1, VBYLD 2026",
      "National finalist, top 0.0005% of 50.49 lakh. Presented Krishyak to the Union Agriculture Minister.", "2026"),
     ("nasa", "Global Finalist Nominee", "NASA Space Apps Challenge, exoplanet detection.", "2025"),
-    ("iete", "1st place, IETE Engineers' Day", "Student project competition, with Krishyak.", "2026"),
+    ("openai", "Codex for Open Source", "Selected by OpenAI, with six months of ChatGPT Pro.", "2026"),
+    ("iete", "1st place at IETE, twice",
+     "Engineers' Day 2026 projects, with Krishyak, and Student's Day 2025 design.", "2026"),
     ("producthunt", "#11 Product of the Day", "LLMSlim on its Product Hunt launch.", "2026"),
     ("polaris", "Polaris Fellowship, final round", "Top 100 applicants from across India.", "2026"),
     ("sih", "Smart India Hackathon 2026", "BIT Jaipur internal round, nominated for the next round.", "2026"),
@@ -108,7 +111,6 @@ RECOGNITION = [
     ("stem2connect", "Honorable Mention, STEM2Connect",
      "AI hackathon on Devpost with 913 participants, with Exhale.", "2026"),
     ("thoughtworks", "Top 10, HackLoop", "Finalist from 1,600+ entrants, finale at Thoughtworks.", "2025"),
-    ("iete", "1st prize, IETE Student's Day", "Design competition, IETE Bhawan, Jaipur.", "2025"),
 ]
 
 WORK = [  # (logo, org, role, when, note)

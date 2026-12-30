@@ -45,10 +45,11 @@
 </p>
 
 <details>
-<summary><b>More projects</b> (9)</summary>
+<summary><b>More projects</b> (10)</summary>
 
 - **[Tolu](https://github.com/Thanatos9404/tolu)** The cheapest mix of grocery packs, then a check of the shop bill.
 - **[BaatBoard](https://baatboard.vercel.app)** An offline English and Hindi communication board for two people.
+- **[Spanda](https://ameyor.in/work/spanda)** A vocal practice app for Hindustani singers, built for a client.
 - **[Ringback](https://github.com/Thanatos9404/ringback-releases)** A phone call when your coding agent needs you.
 - **[RuleDost](https://ruledost.vercel.app)** Hackathon rules, decoded with receipts.
 - **[StudyTwin](https://github.com/Thanatos9404/StudyTwin)** A tutor that cites your course material.
