@@ -18,7 +18,7 @@
 
 ## LLMSlim
 
-<a href="https://www.llmslim.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llmslim-dark.svg"><img alt="LLMSlim v1.0.0: The context layer for production AI agents. 212× lower cost than Mem0 (LongMemEval); 42× lower cost, same accuracy (vs full history); 3× fewer tokens, same score (LongBench v1); +21 points over LLMLingua-2 (NaturalQuestions). Backed by OpenAI, Claude, MongoDB, Sarvam, Zoho, Auth0, Zendesk, Mixpanel, Sentry, Descope, Pulumi, Honeycomb, Exa, Neo4j, Cartesia, Nebius, Notion, Snyk, Gitar, Composio, Future AGI, Reducto, Blacksmith, Neon." src="assets/llmslim-light.svg" width="100%"></picture></a>
+<a href="https://www.llmslim.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llmslim-dark.svg"><img alt="LLMSlim v1.0.0: Context-aware memory for AI agents. 212× lower cost than Mem0 (LongMemEval); 42× lower cost, same accuracy (vs full history); 3× fewer tokens, same score (LongBench v1); +21 points over LLMLingua-2 (NaturalQuestions). Backed by OpenAI, Claude, MongoDB, Sarvam, Zoho, Auth0, Zendesk, Mixpanel, Sentry, Descope, Pulumi, Honeycomb, Exa, Neo4j, Cartesia, Nebius, Notion, Snyk, Gitar, Composio, Future AGI, Reducto, Blacksmith, Neon." src="assets/llmslim-light.svg" width="100%"></picture></a>
 
 <p align="center">
   <a href="https://www.llmslim.app">Website</a> &nbsp;·&nbsp; <a href="https://www.llmslim.app/docs/getting-started">Docs</a> &nbsp;·&nbsp; <a href="https://www.llmslim.app/benchmarks">Benchmarks</a> &nbsp;·&nbsp; <a href="https://pypi.org/project/llmslim/">PyPI</a> &nbsp;·&nbsp; <a href="https://github.com/Thanatos9404/llmslim">Source</a>
@@ -34,7 +34,7 @@
 
 <p align="center">
   <a href="https://github.com/Thanatos9404/pratibimb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-pratibimb-dark.svg"><img alt="Pratibimb: A physiology and ML digital twin for Type 2 diabetes. Digital Twin Challenge 2026." src="assets/p-pratibimb-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/Thanatos9404/exhale"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-exhale-dark.svg"><img alt="Exhale: Smog forecasts and a lower-exposure day for families. Promptwars Challenge 6." src="assets/p-exhale-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/Thanatos9404/exhale"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-exhale-dark.svg"><img alt="Exhale: Smog forecasts and a lower-exposure day for families. Stem2Connect Honorable Mention." src="assets/p-exhale-light.svg" width="49%"></picture></a>
   <br><sub>Pratibimb: <a href="https://pratibimb-omega.vercel.app">Live console</a> &nbsp;·&nbsp; Exhale: <a href="https://exhale-air.vercel.app">Live app</a></sub>
 </p>
 
@@ -47,8 +47,8 @@
 <details>
 <summary><b>More projects</b> (9)</summary>
 
-- **[tolu](https://github.com/Thanatos9404/tolu)** <sub>new</sub> Tolu finds the cheapest mix of grocery packs, then checks your shop bill.
-- **[baatboard](https://github.com/Thanatos9404/baatboard)** <sub>new</sub> An offline English and Hindi communication board for two people. Point, spell, listen and correct a misunderstanding. [Live](https://baatboard.vercel.app/)
+- **[Tolu](https://github.com/Thanatos9404/tolu)** The cheapest mix of grocery packs, then a check of the shop bill.
+- **[BaatBoard](https://baatboard.vercel.app)** An offline English and Hindi communication board for two people.
 - **[Ringback](https://github.com/Thanatos9404/ringback-releases)** A phone call when your coding agent needs you.
 - **[RuleDost](https://ruledost.vercel.app)** Hackathon rules, decoded with receipts.
 - **[StudyTwin](https://github.com/Thanatos9404/StudyTwin)** A tutor that cites your course material.
@@ -61,13 +61,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="303 pull requests to 106 organisations, 140 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="305 pull requests to 106 organisations, 151 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
-<p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 21 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
+<p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 22 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 303 pull requests</b> (140 merged), grouped by organisation</summary>
+<summary><b>All 305 pull requests</b> (151 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -166,7 +166,7 @@
 - `merged` [fix: align report tables using Unicode character widths](https://github.com/capitalone/datacompy/pull/589) <sub>capitalone/datacompy#589</sub>
 - `merged` [fix: declare UTF-8 consistently in saved HTML reports](https://github.com/capitalone/datacompy/pull/588) <sub>capitalone/datacompy#588</sub>
 
-**Apache** &nbsp;<sub>15 merged of 31</sub>
+**Apache** &nbsp;<sub>19 merged of 32</sub>
 
 - `merged` [Stop re-hashing node source on every execution (OpenTelemetry, caching)](https://github.com/apache/hamilton/pull/1756) <sub>apache/hamilton#1756</sub>
 - `merged` [(Issue 1154)(consumer) Fix bogus values in the processing time metric](https://github.com/apache/pulsar-client-go/pull/1550) <sub>apache/pulsar-client-go#1550</sub>
@@ -179,13 +179,16 @@
 - `merged` [scriptelement.py, buildelement.py: Report relative directories as errors](https://github.com/apache/buildstream/pull/2212) <sub>apache/buildstream#2212</sub>
 - `merged` [_testing/_sourcetests/utils.py: Make the copied test project writable](https://github.com/apache/buildstream/pull/2221) <sub>apache/buildstream#2221</sub>
 - `merged` [element.py: Report a relative shell mount path as an error](https://github.com/apache/buildstream/pull/2220) <sub>apache/buildstream#2220</sub>
+- `merged` [(Python) Respect without_defaults in Top.Of with the global window](https://github.com/apache/beam/pull/41570) <sub>apache/beam#41570</sub>
 - `merged` [(Python) Match the output path of file-based sinks literally](https://github.com/apache/beam/pull/41569) <sub>apache/beam#41569</sub>
 - `merged` [Don't keep workspace mtimes in the files of an artifact](https://github.com/apache/buildstream/pull/2229) <sub>apache/buildstream#2229</sub>
 - `merged` [(Python) Support fractional delays in AfterProcessingTime](https://github.com/apache/beam/pull/41575) <sub>apache/beam#41575</sub>
 - `merged` [fix(pydevlake): retry rate-limited requests without repeating pagination](https://github.com/apache/devlake/pull/9543) <sub>apache/devlake#9543</sub>
+- `merged` [fix(pydevlake): bound waits when retrying rate-limited requests](https://github.com/apache/devlake/pull/9571) <sub>apache/devlake#9571</sub>
+- `merged` [fix(redmine): stop pagination when an empty page cannot advance the offset](https://github.com/apache/devlake/pull/9570) <sub>apache/devlake#9570</sub>
+- `merged` [fix(azuredevops): collect pull requests beyond the first page in Python](https://github.com/apache/devlake/pull/9568) <sub>apache/devlake#9568</sub>
 - `open` [fix(timeline): apply progress and emphasis label formatter](https://github.com/apache/echarts/pull/21795) <sub>apache/echarts#21795</sub>
 - `open` [(Python) Build nested rows for struct values in pyarrow batch converters](https://github.com/apache/beam/pull/41201) <sub>apache/beam#41201</sub>
-- `open` [(Python) Respect without_defaults in Top.Of with the global window](https://github.com/apache/beam/pull/41570) <sub>apache/beam#41570</sub>
 - `open` [Treat missing null value counts as unknown in the strict metrics evaluator](https://github.com/apache/iceberg-python/pull/4472) <sub>apache/iceberg-python#4472</sub>
 - `open` [Expand local YAML includes in junction elements](https://github.com/apache/buildstream/pull/2237) <sub>apache/buildstream#2237</sub>
 - `open` [Expand element globs inside explicitly named junctions](https://github.com/apache/buildstream/pull/2244) <sub>apache/buildstream#2244</sub>
@@ -195,10 +198,8 @@
 - `open` [Preserve the full expression when expanding deep variable references](https://github.com/apache/buildstream/pull/2240) <sub>apache/buildstream#2240</sub>
 - `open` [Report missing junction workspaces and allow closing them when project loading fails](https://github.com/apache/buildstream/pull/2238) <sub>apache/buildstream#2238</sub>
 - `open` [Allow workspace subdirectories in the user configuration](https://github.com/apache/buildstream/pull/2245) <sub>apache/buildstream#2245</sub>
-- `open` [fix(pydevlake): bound waits when retrying rate-limited requests](https://github.com/apache/devlake/pull/9571) <sub>apache/devlake#9571</sub>
-- `open` [fix(redmine): stop pagination when an empty page cannot advance the offset](https://github.com/apache/devlake/pull/9570) <sub>apache/devlake#9570</sub>
 - `open` [Avoid weak cache hits in strict mode when a dependency has no ref](https://github.com/apache/buildstream/pull/2247) <sub>apache/buildstream#2247</sub>
-- `open` [fix(azuredevops): collect pull requests beyond the first page in Python](https://github.com/apache/devlake/pull/9568) <sub>apache/devlake#9568</sub>
+- `open` [Report duplicate YAML keys without hanging on Cython 0.29 builds](https://github.com/apache/buildstream/pull/2248) <sub>apache/buildstream#2248</sub>
 
 **OpenTelemetry** &nbsp;<sub>2 merged of 7</sub>
 
@@ -264,16 +265,17 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>4 merged of 10</sub>
+**Pyodide** &nbsp;<sub>8 merged of 11</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
+- `merged` [Document how to set a resolver factory on Client subclasses for Python 3.14](https://github.com/pyodide/micropip/pull/336) <sub>pyodide/micropip#336</sub>
 - `merged` [Avoid a double slash when joining Simple API index URLs](https://github.com/pyodide/micropip/pull/335) <sub>pyodide/micropip#335</sub>
 - `merged` [Apply recipe and host constraints when uv installs build requirements](https://github.com/pyodide/pyodide-build/pull/461) <sub>pyodide/pyodide-build#461</sub>
-- `open` [Document how to set a resolver factory on Client subclasses for Python 3.14](https://github.com/pyodide/micropip/pull/336) <sub>pyodide/micropip#336</sub>
+- `merged` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
+- `merged` [Honor absolute wheel URLs in lock files on Node.js](https://github.com/pyodide/pyodide/pull/6691) <sub>pyodide/pyodide#6691</sub>
+- `merged` [Match equivalent spellings of wheel extras](https://github.com/pyodide/micropip/pull/341) <sub>pyodide/micropip#341</sub>
 - `open` [Preserve bytecode-only modules when compiling a wheel twice](https://github.com/pyodide/pyodide-build/pull/460) <sub>pyodide/pyodide-build#460</sub>
-- `open` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
-- `open` [Honor absolute wheel URLs in lock files on Node.js](https://github.com/pyodide/pyodide/pull/6691) <sub>pyodide/pyodide#6691</sub>
 - `open` [Preserve import names for wheels sharing a namespace in micropip.freeze()](https://github.com/pyodide/micropip/pull/339) <sub>pyodide/micropip#339</sub>
 - `open` [Keep one version per package when resolving direct wheel URLs](https://github.com/pyodide/micropip/pull/340) <sub>pyodide/micropip#340</sub>
 
@@ -371,6 +373,10 @@
 
 - `merged` [(Model Context Protocol Registry) Add LLMSlim](https://github.com/raycast/extensions/pull/32584) <sub>raycast/extensions#32584</sub>
 
+**Future AGI** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
+
 **Cloud Custodian** &nbsp;<sub>1 merged of 3</sub>
 
 - `merged` [core - resolver - skip blank rows in value_from csv2dict](https://github.com/cloud-custodian/cloud-custodian/pull/11227) <sub>cloud-custodian/cloud-custodian#11227</sub>
@@ -386,10 +392,6 @@
 
 - `merged` [fix(OSPS-QA-06.01): ignore skipped and neutral check runs](https://github.com/ossf/pvtr-github-repo-scanner/pull/514) <sub>ossf/pvtr-github-repo-scanner#514</sub>
 - `open` [:seedling: Use os.Root to extract and read remote repository archives](https://github.com/ossf/scorecard/pull/5353) <sub>ossf/scorecard#5353</sub>
-
-**Future AGI** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
 
 **EvoScientist** &nbsp;<sub>8 merged of 8</sub>
 
@@ -416,15 +418,19 @@
 - `merged` [fix(idempotency): read expiry from expiry_attr in CachePersistenceLayer](https://github.com/aws-powertools/powertools-lambda-python/pull/8606) <sub>aws-powertools/powertools-lambda-python#8606</sub>
 - `merged` [fix(event_handler): strip the HTTP API stage only when rawPath has it](https://github.com/aws-powertools/powertools-lambda-python/pull/8605) <sub>aws-powertools/powertools-lambda-python#8605</sub>
 
-**Carvel** &nbsp;<sub>3 merged of 7</sub>
+**The Rust Programming Language** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [Warn about standalone links and split descriptions in community updates](https://github.com/rust-lang/this-week-in-rust/pull/9235) <sub>rust-lang/this-week-in-rust#9235</sub>
+
+**Carvel** &nbsp;<sub>4 merged of 7</sub>
 
 - `merged` [Allow template.replace() to reuse the placeholder's map key](https://github.com/carvel-dev/ytt/pull/1019) <sub>carvel-dev/ytt#1019</sub>
 - `merged` [Apply overlays in input order across nested files](https://github.com/carvel-dev/ytt/pull/1040) <sub>carvel-dev/ytt#1040</sub>
 - `merged` [Isolate schema defaults for each array item](https://github.com/carvel-dev/ytt/pull/1039) <sub>carvel-dev/ytt#1039</sub>
+- `merged` [Report the replacing document's location in data values errors](https://github.com/carvel-dev/ytt/pull/1044) <sub>carvel-dev/ytt#1044</sub>
 - `open` [Let template.replace() target the caller from a loaded module](https://github.com/carvel-dev/ytt/pull/1037) <sub>carvel-dev/ytt#1037</sub>
 - `open` [Report sync failures in --json output](https://github.com/carvel-dev/vendir/pull/499) <sub>carvel-dev/vendir#499</sub>
 - `open` [kctrl: preserve build metadata in default package repository tags](https://github.com/carvel-dev/kapp-controller/pull/1905) <sub>carvel-dev/kapp-controller#1905</sub>
-- `open` [Report the replacing document's location in data values errors](https://github.com/carvel-dev/ytt/pull/1044) <sub>carvel-dev/ytt#1044</sub>
 
 **ZNC** &nbsp;<sub>1 merged of 1</sub>
 
@@ -441,6 +447,10 @@
 **Bikeshed** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [Fix Permission denied error from `bikeshed echidna` on Windows](https://github.com/speced/bikeshed/pull/3328) <sub>speced/bikeshed#3328</sub>
+
+**Path Integral Institute** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [Add LLMSlim to registry](https://github.com/pathintegral-institute/mcpm.sh/pull/477) <sub>pathintegral-institute/mcpm.sh#477</sub>
 
 **toolsdk.ai** &nbsp;<sub>1 merged of 1</sub>
 
@@ -488,7 +498,7 @@
 
 **Django** &nbsp;<sub>1 in review</sub>
 
-- `open` [Fixed #37620 -- Fixed a crash ordering by a relation with conditional Meta.ordering.](https://github.com/django/django/pull/22488) <sub>django/django#22488</sub>
+- `closed` [Fixed #37620 -- Fixed a crash ordering by a relation with conditional Meta.ordering.](https://github.com/django/django/pull/22488) <sub>django/django#22488</sub>
 
 **Hoppscotch** &nbsp;<sub>1 in review</sub>
 
@@ -610,10 +620,6 @@
 
 - `open` [Fix UBSAN undefined-shift in ntfs_make_data_run (GH #1857)](https://github.com/sleuthkit/sleuthkit/pull/3576) <sub>sleuthkit/sleuthkit#3576</sub>
 
-**The Rust Programming Language** &nbsp;<sub>1 in review</sub>
-
-- `open` [Warn about standalone links and split descriptions in community updates](https://github.com/rust-lang/this-week-in-rust/pull/9235) <sub>rust-lang/this-week-in-rust#9235</sub>
-
 **RDFLib** &nbsp;<sub>1 in review</sub>
 
 - `open` [fix: support solution modifiers in short form CONSTRUCT WHERE queries](https://github.com/RDFLib/rdflib/pull/3660) <sub>RDFLib/rdflib#3660</sub>
@@ -638,10 +644,6 @@
 
 - `open` [fix: set element_type for ARRAY fields in insert and upsert requests](https://github.com/milvus-io/pymilvus/pull/3872) <sub>milvus-io/pymilvus#3872</sub>
 
-**Path Integral Institute** &nbsp;<sub>1 in review</sub>
-
-- `open` [Add LLMSlim to registry](https://github.com/pathintegral-institute/mcpm.sh/pull/477) <sub>pathintegral-institute/mcpm.sh#477</sub>
-
 **conda-forge** &nbsp;<sub>1 in review</sub>
 
 - `open` [Add llmslim](https://github.com/conda-forge/staged-recipes/pull/35309) <sub>conda-forge/staged-recipes#35309</sub>
@@ -660,7 +662,7 @@
 
 **Self-custody Solutions** &nbsp;<sub>1 in review</sub>
 
-- `open` [fix: require a TC Code to enable TC Flash Hash at Boot](https://github.com/selfcustody/krux/pull/966) <sub>selfcustody/krux#966</sub>
+- `closed` [fix: require a TC Code to enable TC Flash Hash at Boot](https://github.com/selfcustody/krux/pull/966) <sub>selfcustody/krux#966</sub>
 
 **Cadence** &nbsp;<sub>1 in review</sub>
 
@@ -695,7 +697,7 @@
 
 ## Recognition
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img alt="Recognition: VBYLD 2026 Rajasthan Rank 1, NASA Space Apps Global Finalist Nominee, IETE first places, Product Hunt #11, Polaris Fellowship final round, SIH 2026, HackLoop top 10." src="assets/recognition-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img alt="Recognition: VBYLD 2026 Rajasthan Rank 1, NASA Space Apps Global Finalist Nominee, IETE first places, Product Hunt #11, Polaris Fellowship final round, SIH 2026, NVIDIA Inception, STEM2Connect honorable mention, HackLoop top 10." src="assets/recognition-light.svg" width="100%"></picture>
 
 ## Experience
 

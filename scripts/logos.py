@@ -24,6 +24,7 @@ NAMED = {
     "mybharat": "mybharat.png", "nasa": "gh-nasa.png", "iete": "iete.png", "producthunt": "gh-producthunt.png",
     "polaris": "gh-polaris-school-of-technology.png", "thoughtworks": "gh-thoughtworks.png", "sih": "sih.png",
     "hackerrank": "gh-hackerrank.png",
+    "stem2connect": "stem2connect.png",
     # LLMSlim startup programs
     "openai": "gh-openai.png", "anthropic": "gh-anthropics.png", "mongodb": "gh-mongodb.png",
     "sarvam": "gh-sarvamai.png", "zoho": "gh-zoho.png", "auth0": "gh-auth0.png", "zendesk": "gh-zendesk.png",

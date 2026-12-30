@@ -118,7 +118,8 @@ def build() -> str:
     # Recognition, experience, stack, activity
     o += ["## Recognition", "", pic("recognition", "Recognition: VBYLD 2026 Rajasthan Rank 1, NASA Space Apps Global "
                                                    "Finalist Nominee, IETE first places, Product Hunt #11, Polaris "
-                                                   "Fellowship final round, SIH 2026, HackLoop top 10.", "100%"), ""]
+                                                   "Fellowship final round, SIH 2026, NVIDIA Inception, "
+                                                   "STEM2Connect honorable mention, HackLoop top 10.", "100%"), ""]
     o += ["## Experience", "", pic("experience", "Experience: DRDO Scientific Analysis Group research intern, founder "
                                                  "of AMEYOR, Olinp Technologies AI/ML intern; AWS Student Builder Group "
                                                  "Leader, GeeksforGeeks Campus Mantri, IIC Head, GDG on Campus, Google "

@@ -14,7 +14,7 @@ NAME = ("Yashvardhan", "Thanvi.")
 STATUS = ["Available for freelance work", "Jaipur, India · IST"]
 # Hero paragraph: (text, emphasised?) runs.
 INTRO = [
-    ("Founder of ", False), ("LLMSlim", True), (", the open-source context layer for production AI agents, "
+    ("Founder of ", False), ("LLMSlim", True), (", open-source memory that fits each AI agent's token budget, "
                                                  "backed by ", False), ("24 startup programs", True),
     (". I also run ", False), ("AMEYOR", True), (", my AI and software studio. Previously AI/ML research at ", False),
     ("DRDO", True), (".", False),
@@ -35,10 +35,10 @@ LINKS = [  # (href, asset name, label, icon, primary)
 ]
 
 LLMSLIM = {
-    "tagline": "The context layer for production AI agents.",
-    "about": "Compress, plan and budget what the model sees, from prompts and chat history to RAG chunks, tool "
-             "schemas and agent memory. It runs inside your own process: no API key, no network call.",
-    "facts": "1,648 TESTS  ·  93% BRANCH COVERAGE  ·  MIT",
+    "tagline": "Context-aware memory for AI agents.",
+    "about": "Finds the right details from past conversations and fits them, with prompts, RAG chunks and tool "
+             "schemas, into a token budget. It runs inside your own process: no API key, no network call.",
+    "facts": "4,203 TESTS  ·  93% BRANCH COVERAGE  ·  MIT",
     "stats": [  # (big, label, source) exactly four
         ("212×", "lower cost than Mem0", "LongMemEval"),
         ("42×", "lower cost, same accuracy", "vs full history"),
@@ -72,7 +72,7 @@ PROJECTS = [
      "tag": "DIGITAL TWIN CHALLENGE 2026", "line": "A physiology and ML digital twin for Type 2 diabetes",
      "links": [("Live console", "https://pratibimb-omega.vercel.app")]},
     {"repo": "exhale", "name": "Exhale", "shot": "exhale",
-     "tag": "PROMPTWARS CHALLENGE 6", "line": "Smog forecasts and a lower-exposure day for families",
+     "tag": "STEM2CONNECT HONORABLE MENTION", "line": "Smog forecasts and a lower-exposure day for families",
      "links": [("Live app", "https://exhale-air.vercel.app")]},
     {"repo": "passerelle", "name": "Passerelle", "shot": "passerelle",
      "tag": "HACK APERTUS 2026", "line": "An air-gapped caseworker assistant on Apertus",
@@ -84,6 +84,8 @@ PROJECTS = [
 
 # Listed inside "More projects": (name, href, short description)
 MORE = [
+    ("Tolu", "https://github.com/Thanatos9404/tolu", "the cheapest mix of grocery packs, then a check of the shop bill"),
+    ("BaatBoard", "https://baatboard.vercel.app", "an offline English and Hindi communication board for two people"),
     ("Ringback", "https://github.com/Thanatos9404/ringback-releases", "a phone call when your coding agent needs you"),
     ("RuleDost", "https://ruledost.vercel.app", "hackathon rules, decoded with receipts"),
     ("StudyTwin", "https://github.com/Thanatos9404/StudyTwin", "a tutor that cites your course material"),
@@ -102,6 +104,9 @@ RECOGNITION = [
     ("producthunt", "#11 Product of the Day", "LLMSlim on its Product Hunt launch.", "2026"),
     ("polaris", "Polaris Fellowship, final round", "Top 100 applicants from across India.", "2026"),
     ("sih", "Smart India Hackathon 2026", "BIT Jaipur internal round, nominated for the next round.", "2026"),
+    ("gh:NVIDIA", "NVIDIA Inception", "LLMSlim was accepted into NVIDIA's program for startups.", "2026"),
+    ("stem2connect", "Honorable Mention, STEM2Connect",
+     "AI hackathon on Devpost with 913 participants, with Exhale.", "2026"),
     ("thoughtworks", "Top 10, HackLoop", "Finalist from 1,600+ entrants, finale at Thoughtworks.", "2025"),
     ("iete", "1st prize, IETE Student's Day", "Design competition, IETE Bhawan, Jaipur.", "2025"),
 ]
@@ -151,6 +156,6 @@ FOOTER_LINKS = [
 
 # Public repos that the automatic "More projects" list should never pick up.
 AUTO_EXCLUDE = {"Thanatos9404", "Thanatos9404.github.io", "StackUnderflow_BIT-Mesra-Jaipur", "Portfolio-Website",
-                "SoapySDR", "todo-app", "hackathon-demo-videos", "ringback-releases"}
+                "SoapySDR", "todo-app", "hackathon-demo-videos", "ringback-releases", "tolu", "baatboard"}
 # Brand-new public repos (last 60 days, not featured above) are added to "More projects" automatically.
 FRESH_MAX = 4
