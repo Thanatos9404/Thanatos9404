@@ -62,13 +62,13 @@
 
 ## Open source
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="305 pull requests to 106 organisations, 151 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img alt="305 pull requests to 106 organisations, 152 merged. Merged at NVIDIA, Microsoft, Google, Meta, AWS, IBM, Tesla, Uber, Mozilla, Capital One, Apache, OpenTelemetry." src="assets/oss-light.svg" width="100%"></picture>
 
 <p align="center"><sub>LLMSlim ships in the <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent plugin catalog</a> and the <a href="https://github.com/raycast/extensions">Raycast Store</a> and the <a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry">Toolsdk MCP Registry</a>, and is listed in 22 curated lists, including <a href="https://github.com/EmbraceAGI/awesome-chatgpt-zh">Awesome Chatgpt Zh</a>, <a href="https://github.com/KalyanKS-NLP/llm-engineer-toolkit">LLM Engineer Toolkit</a> and <a href="https://github.com/yzfly/Awesome-MCP-ZH">Awesome MCP ZH</a>.</sub></p>
 
 <!-- OSS:START -->
 <details>
-<summary><b>All 305 pull requests</b> (151 merged), grouped by organisation</summary>
+<summary><b>All 305 pull requests</b> (152 merged), grouped by organisation</summary>
 
 **NVIDIA** &nbsp;<sub>3 merged of 5</sub>
 
@@ -266,7 +266,7 @@
 - `merged` [fix(needle_haystack): keep context length and depth as metric dimensions](https://github.com/modelscope/evalscope/pull/1851) <sub>modelscope/evalscope#1851</sub>
 - `merged` [fix(metrics): name numeric dimensions in metric labels](https://github.com/modelscope/evalscope/pull/1856) <sub>modelscope/evalscope#1856</sub>
 
-**Pyodide** &nbsp;<sub>8 merged of 11</sub>
+**Pyodide** &nbsp;<sub>9 merged of 11</sub>
 
 - `merged` [Add a `--pre` flag to `pyodide skeleton pypi`](https://github.com/pyodide/pyodide-build/pull/439) <sub>pyodide/pyodide-build#439</sub>
 - `merged` [Pass uv environment variables to build requirement installs](https://github.com/pyodide/pyodide-build/pull/438) <sub>pyodide/pyodide-build#438</sub>
@@ -275,10 +275,10 @@
 - `merged` [Apply recipe and host constraints when uv installs build requirements](https://github.com/pyodide/pyodide-build/pull/461) <sub>pyodide/pyodide-build#461</sub>
 - `merged` [Validate recipe directories before setting up the build environment](https://github.com/pyodide/pyodide-build/pull/459) <sub>pyodide/pyodide-build#459</sub>
 - `merged` [Honor absolute wheel URLs in lock files on Node.js](https://github.com/pyodide/pyodide/pull/6691) <sub>pyodide/pyodide#6691</sub>
+- `merged` [Keep one version per package when resolving direct wheel URLs](https://github.com/pyodide/micropip/pull/340) <sub>pyodide/micropip#340</sub>
 - `merged` [Match equivalent spellings of wheel extras](https://github.com/pyodide/micropip/pull/341) <sub>pyodide/micropip#341</sub>
 - `open` [Preserve bytecode-only modules when compiling a wheel twice](https://github.com/pyodide/pyodide-build/pull/460) <sub>pyodide/pyodide-build#460</sub>
 - `open` [Preserve import names for wheels sharing a namespace in micropip.freeze()](https://github.com/pyodide/micropip/pull/339) <sub>pyodide/micropip#339</sub>
-- `open` [Keep one version per package when resolving direct wheel URLs](https://github.com/pyodide/micropip/pull/340) <sub>pyodide/micropip#340</sub>
 
 **Containers** &nbsp;<sub>1 merged of 3</sub>
 
@@ -366,6 +366,10 @@
 
 - `merged` [Make Matrix.rotate() and Matrix.scale() compose with the current matrix](https://github.com/kivy/kivy/pull/9483) <sub>kivy/kivy#9483</sub>
 
+**Future AGI** &nbsp;<sub>1 merged of 1</sub>
+
+- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
+
 **rustls** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [Keep CompressionCache variants consistent and check std API compatibility in CI](https://github.com/rustls/rustls/pull/3542) <sub>rustls/rustls#3542</sub>
@@ -373,10 +377,6 @@
 **Raycast** &nbsp;<sub>1 merged of 1</sub>
 
 - `merged` [(Model Context Protocol Registry) Add LLMSlim](https://github.com/raycast/extensions/pull/32584) <sub>raycast/extensions#32584</sub>
-
-**Future AGI** &nbsp;<sub>1 merged of 1</sub>
-
-- `merged` [fix(frontend): match jinja2 scoping when extracting template variables (agent)](https://github.com/future-agi/future-agi/pull/3767) <sub>future-agi/future-agi#3767</sub>
 
 **Cloud Custodian** &nbsp;<sub>1 merged of 3</sub>
 
